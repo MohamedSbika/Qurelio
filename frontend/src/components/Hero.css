@@ -1,0 +1,16 @@
+/* Custom styles for react-slick carousel dots */
+.slick-dots {
+  bottom: 25px;
+}
+
+.slick-dots li button:before {
+  font-size: 10px;
+  color: white;
+  opacity: 0.5;
+  transition: all 0.3s ease;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #22d3ee; /* A bright cyan color */
+  opacity: 1;
+}

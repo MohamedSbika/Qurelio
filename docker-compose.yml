@@ -1,0 +1,23 @@
+# my-rag-monorepo/docker-compose.yml
+version: '3.8'
+
+services:
+  
+  chromadb:
+    image: chromadb/chroma
+    container_name: chromadb
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  rabbitmq:
+    image: rabbitmq:3-management # Image avec interface de gestion
+    container_name: rabbitmq
+    ports:
+      - "5672:5672" # Port AMQP pour la communication
+      - "15672:15672" # Port pour l'interface de gestion RabbitMQ (accessible sur http://localhost:15672 avec user/password guest/guest)
+    environment:
+      RABBITMQ_DEFAULT_USER: hadil
+      RABBITMQ_DEFAULT_PASS: hadil123
+    restart: unless-stopped
+

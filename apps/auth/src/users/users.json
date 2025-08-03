@@ -1,0 +1,49 @@
+[
+    {
+        "email" : "hadil@gmail.com",
+        "password" : "hadil123*"
+    },
+    {
+        "email": "hadilbenmessaouda11@gmail.com",
+         "password": "hadil1234*",
+         "firstName": "Hadyl",
+         "lastName": "BM"
+    },
+
+
+
+    {
+        "email": "hadilBM@gmail.com",
+        "password": "hadil1234*",
+        "firstName": "Hadil",
+        "lastName": "Ben Messaouda"
+    },
+    {
+        "email": "hori33581@gmail.com",
+         "password": "hori1234*",
+         "firstName": "Med",
+         "lastName": "Horri"
+    },
+    {
+        "email": "johnDoe@example.com",
+        "password": "john1234*",
+        "firstName": "John",
+        "lastName": "Doe"
+    },
+    {
+        "email": "sarahSmith@example.com",
+        "password": "sarah1234*",
+        "firstName": "Sarah",
+        "lastName": "Smith"
+    },
+    {
+        "email": "alexJohnson@example.com",
+        "password": "alex1234*",
+        "firstName": "Alex",
+        "lastName": "Johnson"
+    },
+
+    {"oldPassword": "hori1234*" ,
+"newPassword": "HamaHori1234*"}
+]
+

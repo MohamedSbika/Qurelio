@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "@langchain/community": "^0.3.45",
+    "@langchain/google-genai": "^0.2.10",
+    "chart.js": "^4.4.9",
+    "chartjs-node-canvas": "^5.0.0",
+    "chromadb": "^2.4.6",
+    "dotenv": "^16.5.0",
+    "langchain": "^0.3.27",
+    "puppeteer": "^24.10.1"
+  }
+}

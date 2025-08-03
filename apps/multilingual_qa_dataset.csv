@@ -1,0 +1,1001 @@
+question_id,question_lang,question_text,answer_text,domain_tag,complexity
+0001,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0002,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0003,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0004,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0005,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0006,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0007,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0008,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0009,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0010,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0011,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0012,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0013,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0014,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0015,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0016,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0017,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0018,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0019,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0020,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0021,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0022,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0023,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0024,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0025,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0026,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0027,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0028,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0029,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0030,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0031,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0032,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0033,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0034,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0035,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0036,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0037,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0038,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0039,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0040,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0041,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0042,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0043,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0044,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0045,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0046,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0047,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0048,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0049,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0050,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0051,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0052,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0053,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0054,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0055,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0056,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0057,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0058,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0059,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0060,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0061,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0062,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0063,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0064,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0065,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0066,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0067,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0068,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0069,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0070,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0071,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0072,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0073,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0074,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0075,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0076,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0077,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0078,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0079,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0080,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0081,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0082,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0083,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0084,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0085,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0086,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0087,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0088,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0089,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0090,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0091,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0092,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0093,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0094,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0095,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0096,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0097,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0098,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0099,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0100,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0101,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0102,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0103,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0104,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0105,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0106,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0107,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0108,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0109,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0110,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0111,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0112,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0113,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0114,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0115,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0116,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0117,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0118,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0119,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0120,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0121,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0122,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0123,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0124,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0125,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0126,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0127,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0128,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0129,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0130,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0131,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0132,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0133,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0134,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0135,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0136,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0137,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0138,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0139,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0140,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0141,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0142,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0143,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0144,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0145,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0146,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0147,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0148,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0149,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0150,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0151,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0152,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0153,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0154,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0155,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0156,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0157,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0158,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0159,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0160,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0161,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0162,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0163,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0164,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0165,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0166,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0167,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0168,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0169,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0170,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0171,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0172,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0173,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0174,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0175,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0176,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0177,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0178,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0179,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0180,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0181,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0182,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0183,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0184,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0185,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0186,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0187,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0188,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0189,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0190,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0191,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0192,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0193,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0194,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0195,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0196,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0197,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0198,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0199,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0200,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0201,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0202,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0203,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0204,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0205,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0206,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0207,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0208,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0209,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0210,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0211,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0212,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0213,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0214,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0215,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0216,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0217,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0218,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0219,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0220,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0221,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0222,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0223,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0224,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0225,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0226,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0227,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0228,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0229,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0230,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0231,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0232,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0233,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0234,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0235,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0236,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0237,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0238,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0239,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0240,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0241,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0242,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0243,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0244,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0245,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0246,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0247,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0248,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0249,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0250,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0251,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0252,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0253,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0254,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0255,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0256,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0257,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0258,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0259,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0260,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0261,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0262,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0263,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0264,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0265,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0266,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0267,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0268,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0269,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0270,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0271,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0272,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0273,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0274,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0275,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0276,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0277,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0278,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0279,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0280,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0281,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0282,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0283,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0284,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0285,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0286,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0287,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0288,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0289,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0290,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0291,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0292,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0293,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0294,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0295,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0296,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0297,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0298,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0299,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0300,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0301,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0302,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0303,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0304,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0305,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0306,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0307,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0308,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0309,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0310,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0311,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0312,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0313,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0314,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0315,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0316,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0317,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0318,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0319,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0320,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0321,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0322,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0323,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0324,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0325,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0326,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0327,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0328,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0329,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0330,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0331,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0332,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0333,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0334,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0335,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0336,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0337,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0338,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0339,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0340,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0341,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0342,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0343,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0344,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0345,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0346,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0347,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0348,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0349,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0350,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0351,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0352,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0353,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0354,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0355,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0356,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0357,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0358,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0359,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0360,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0361,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0362,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0363,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0364,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0365,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0366,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0367,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0368,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0369,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0370,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0371,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0372,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0373,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0374,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0375,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0376,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0377,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0378,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0379,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0380,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0381,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0382,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0383,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0384,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0385,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0386,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0387,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0388,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0389,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0390,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0391,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0392,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0393,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0394,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0395,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0396,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0397,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0398,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0399,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0400,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0401,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0402,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0403,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0404,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0405,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0406,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0407,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0408,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0409,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0410,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0411,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0412,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0413,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0414,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0415,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0416,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0417,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0418,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0419,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0420,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0421,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0422,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0423,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0424,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0425,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0426,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0427,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0428,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0429,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0430,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0431,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0432,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0433,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0434,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0435,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0436,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0437,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0438,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0439,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0440,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0441,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0442,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0443,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0444,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0445,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0446,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0447,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0448,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0449,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0450,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0451,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0452,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0453,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0454,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0455,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0456,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0457,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0458,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0459,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0460,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0461,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0462,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0463,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0464,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0465,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0466,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0467,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0468,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0469,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0470,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0471,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0472,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0473,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0474,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0475,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0476,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0477,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0478,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0479,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0480,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0481,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0482,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0483,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0484,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0485,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0486,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0487,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0488,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0489,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0490,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0491,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0492,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0493,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0494,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0495,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0496,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0497,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0498,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0499,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0500,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0501,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0502,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0503,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0504,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0505,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0506,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0507,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0508,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0509,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0510,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0511,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0512,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0513,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0514,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0515,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0516,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0517,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0518,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0519,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0520,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0521,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0522,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0523,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0524,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0525,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0526,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0527,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0528,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0529,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0530,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0531,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0532,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0533,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0534,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0535,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0536,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0537,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0538,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0539,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0540,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0541,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0542,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0543,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0544,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0545,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0546,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0547,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0548,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0549,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0550,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0551,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0552,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0553,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0554,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0555,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0556,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0557,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0558,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0559,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0560,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0561,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0562,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0563,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0564,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0565,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0566,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0567,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0568,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0569,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0570,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0571,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0572,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0573,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0574,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0575,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0576,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0577,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0578,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0579,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0580,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0581,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0582,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0583,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0584,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0585,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0586,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0587,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0588,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0589,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0590,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0591,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0592,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0593,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0594,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0595,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0596,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0597,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0598,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0599,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0600,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0601,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0602,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0603,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0604,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0605,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0606,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0607,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0608,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0609,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0610,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0611,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0612,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0613,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0614,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0615,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0616,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0617,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0618,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0619,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0620,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0621,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0622,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0623,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0624,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0625,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0626,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0627,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0628,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0629,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0630,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0631,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0632,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0633,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0634,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0635,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0636,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0637,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0638,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0639,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0640,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0641,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0642,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0643,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0644,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0645,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0646,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0647,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0648,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0649,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0650,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0651,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0652,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0653,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0654,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0655,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0656,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0657,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0658,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0659,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0660,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0661,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0662,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0663,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0664,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0665,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0666,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0667,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0668,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0669,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0670,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0671,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0672,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0673,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0674,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0675,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0676,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0677,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0678,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0679,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0680,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0681,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0682,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0683,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0684,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0685,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0686,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0687,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0688,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0689,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0690,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0691,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0692,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0693,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0694,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0695,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0696,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0697,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0698,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0699,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0700,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0701,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0702,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0703,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0704,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0705,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0706,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0707,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0708,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0709,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0710,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0711,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0712,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0713,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0714,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0715,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0716,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0717,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0718,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0719,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0720,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0721,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0722,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0723,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0724,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0725,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0726,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0727,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0728,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0729,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0730,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0731,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0732,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0733,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0734,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0735,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0736,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0737,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0738,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0739,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0740,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0741,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0742,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0743,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0744,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0745,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0746,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0747,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0748,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0749,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0750,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0751,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0752,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0753,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0754,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0755,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0756,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0757,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0758,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0759,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0760,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0761,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0762,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0763,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0764,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0765,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0766,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0767,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0768,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0769,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0770,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0771,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0772,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0773,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0774,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0775,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0776,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0777,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0778,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0779,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0780,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0781,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0782,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0783,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0784,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0785,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0786,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0787,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0788,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0789,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0790,en,Expliquez la gestion de la qualité totale.,La gestion de la qualité totale est une approche systématique...,quality,complex
+0791,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0792,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0793,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0794,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0795,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0796,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0797,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0798,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0799,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0800,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0801,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0802,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0803,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0804,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0805,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0806,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0807,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0808,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0809,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0810,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0811,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0812,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0813,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0814,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0815,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0816,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0817,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0818,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0819,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0820,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0821,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0822,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0823,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0824,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0825,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0826,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0827,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0828,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0829,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0830,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0831,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0832,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0833,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0834,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0835,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0836,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0837,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0838,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0839,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0840,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0841,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0842,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0843,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0844,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0845,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0846,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0847,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0848,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0849,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0850,en,What is customer service?,Customer service is assistance provided by a company to its users.,services,simple
+0851,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0852,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0853,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0854,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0855,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0856,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0857,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0858,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0859,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0860,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0861,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0862,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0863,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0864,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0865,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0866,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0867,en,Expliquez comment fonctionne une base de données.,Elle stocke des données structurées accessibles via des requêtes.,tech,complex
+0868,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0869,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0870,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0871,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0872,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0873,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0874,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0875,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0876,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0877,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0878,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0879,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0880,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0881,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0882,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0883,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0884,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0885,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0886,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0887,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0888,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0889,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0890,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0891,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0892,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0893,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0894,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0895,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0896,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0897,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0898,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0899,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0900,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0901,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0902,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0903,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0904,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0905,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0906,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0907,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0908,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0909,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0910,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0911,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0912,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0913,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0914,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0915,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0916,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0917,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0918,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0919,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0920,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0921,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0922,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0923,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0924,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0925,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0926,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0927,ar,اشرح مراحل التدقيق بالتفصيل.,تشمل مراحل التدقيق التخطيط والتنفيذ...,audit,complex
+0928,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0929,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0930,ar,ما هي الجودة؟,الجودة هي مدى مطابقة المنتج أو الخدمة للمعايير.,quality,simple
+0931,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0932,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0933,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0934,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0935,en,Qu’est-ce qu’un audit ?,Un audit est un examen officiel des comptes.,audit,simple
+0936,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0937,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0938,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0939,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0940,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0941,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0942,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0943,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0944,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0945,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0946,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0947,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0948,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0949,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0950,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0951,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0952,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0953,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0954,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0955,en,What is a computer?,A computer is an electronic device for processing data.,tech,simple
+0956,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0957,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0958,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0959,es,كيف يستجيب الجهاز المناعي للفيروس؟,يبدأ الجهاز المناعي بتنشيط الخلايا التائية والأجسام المضادة.,medical,complex
+0960,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0961,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0962,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0963,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0964,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0965,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0966,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0967,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+0968,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0969,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0970,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0971,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
+0972,ar,اشرح مفهوم إدارة الجودة الشاملة.,إدارة الجودة الشاملة هي نهج يركز على التحسين المستمر...,quality,complex
+0973,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0974,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0975,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0976,ar,اشرح كيفية عمل قاعدة البيانات.,تخزن قاعدة البيانات بيانات منظمة يمكن استعلامها وتعديلها.,tech,complex
+0977,en,How does the immune system respond to a virus?,The immune system activates T-cells and antibodies to fight the virus.,medical,complex
+0978,ar,ما هو دعم العملاء؟,دعم العملاء هو المساعدة التي تقدمها الشركة لعملائها.,services,simple
+0979,en,Décrivez les phases d’un audit.,"Les phases comprennent la planification, l’exécution...",audit,complex
+0980,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0981,en,What is quality?,Quality is the standard of something as measured against other things.,quality,simple
+0982,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0983,en,What is a vaccine?,A vaccine helps the body develop immunity to a disease.,medical,simple
+0984,ar,ما هو اللقاح؟,اللقاح هو مادة تحفز الجسم لإنتاج مناعة ضد المرض.,medical,simple
+0985,en,Qu’est-ce qu’un vaccin ?,Un vaccin aide le corps à développer une immunité.,medical,simple
+0986,en,What is an audit?,An audit is an official inspection of accounts or processes.,audit,simple
+0987,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0988,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0989,en,Comment mesurer la satisfaction client ?,"Par des enquêtes, NPS et retours clients.",services,complex
+0990,es,كيف تقيس رضا العملاء؟,من خلال الاستبيانات ومؤشر NPS والمراجعات.,services,complex
+0991,en,Explain how a database works.,A database stores structured data that can be queried and modified.,tech,complex
+0992,en,How can you measure customer satisfaction?,"You can use surveys, Net Promoter Scores, and reviews.",services,complex
+0993,en,Describe the phases of an audit.,"Audit phases include planning, execution, reporting, and follow-up.",audit,complex
+0994,en,Qu’est-ce qu’un ordinateur ?,C’est un appareil électronique qui traite les données.,tech,simple
+0995,en,Comment le système immunitaire réagit-il à un virus ?,Il active les cellules T et les anticorps.,medical,complex
+0996,ar,ما هو التدقيق؟,التدقيق هو فحص رسمي للبيانات أو العمليات.,audit,simple
+0997,en,Explain Total Quality Management (TQM).,TQM is a continuous improvement approach that focuses on customer satisfaction.,quality,complex
+0998,en,Qu’est-ce que le service client ?,C’est l’assistance fournie aux clients.,services,simple
+0999,ar,ما هو الحاسوب؟,الحاسوب هو جهاز إلكتروني لمعالجة البيانات.,tech,simple
+1000,en,Qu’est-ce que la qualité ?,La qualité est le degré d’excellence d’un produit ou d’un service.,quality,simple
