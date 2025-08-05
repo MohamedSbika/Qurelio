@@ -16,7 +16,8 @@ RUN apk add --no-cache \
   libpng-dev \
   bash \
   curl \
-  git
+  git \
+  libxrender-dev # Added to resolve libXrender.so.1 missing error
 
 WORKDIR /app
 
@@ -28,8 +29,11 @@ COPY .env ./
 # ✅ Supprimer le dossier node_modules s'il existe pour éviter les erreurs ENOTEMPTY
 RUN rm -rf node_modules
 
-# ✅ Installer les dépendances
-RUN npm install
+# Clear npm cache before install
+RUN npm cache clean --force
+
+# ✅ Installer les dépendances with additional flags for debugging
+RUN npm install --verbose
 
 COPY apps/report apps/report
 COPY libs libs
@@ -43,4 +47,5 @@ WORKDIR /app
 
 COPY --from=build /app /app
 
-CMD ["npm", "run", "start:dev report"]
+# Use production start command
+CMD ["npm", "run", "start"]

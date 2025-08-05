@@ -13,7 +13,6 @@
     "start:audit": "nest start audit",
     "start:auth": "nest start auth",
     "start:gateway": "nest start gateway",
-    "start:article": "nest start aticle",
     "start:debug": "nest start --debug --watch",
     "start:prod": "node dist/apps/auth/main",
     "lint": "eslint \"{src,apps,libs,test}/**/*.ts\" --fix",

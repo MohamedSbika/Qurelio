@@ -16,7 +16,8 @@ RUN apk add --no-cache \
   libpng-dev \
   bash \
   curl \
-  git
+  git \
+  libxrender-dev
 
 WORKDIR /app
 
