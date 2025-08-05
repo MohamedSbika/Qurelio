@@ -15,7 +15,7 @@ services:
     container_name: rabbitmq
     ports:
       - "5672:5672" # Port AMQP pour la communication
-      - "15672:15672" # Port pour l'interface de gestion RabbitMQ (accessible sur http://localhost:15672 avec user/password guest/guest)
+      - "15672:15672" # Port pour l'interface de gestion RabbitMQ
     environment:
       RABBITMQ_DEFAULT_USER: hadil
       RABBITMQ_DEFAULT_PASS: hadil123

@@ -7,10 +7,12 @@ dotenv.config(); // Load environment variables from .env file
 
 async function bootstrap() {
 
-  const app = await NestFactory.createMicroservice<MicroserviceOptions>(ChatbotModule, {
+  const app = await NestFactory.create(ChatbotModule);
+  app.connectMicroservice<MicroserviceOptions>({
     transport: Transport.RMQ,
     options: {
-      urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@localhost:5672'],      queue: 'chatbot_queue', 
+      urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@localhost:5672'],
+      queue: 'chatbot_queue',
       noAck: false,
       queueOptions: {
         durable: true,
@@ -35,7 +37,11 @@ async function bootstrap() {
   );
   console.log(process.env.MONGO_URI);
   // Use the microservice transport instead of an HTTP listener
-  await app.listen();  // Ensure it's listening for RMQ and not HTTP
+ await app.startAllMicroservices();
+
+  // 4. Start the HTTP server on a specific port
+  const port = process.env.CHATBOT_PORT || 3004; // Use an environment variable
+  await app.listen(port);
   console.log('Chatbot microservice is listening on RabbitMQ');
   const logger = new Logger('Bootstrap');
   logger.log('Connecting to RabbitMQ...');

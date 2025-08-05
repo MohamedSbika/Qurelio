@@ -1,8 +1,0 @@
-import { NestFactory } from '@nestjs/core';
-import { ComplianceModule } from './compliance.module';
-
-async function bootstrap() {
-  const app = await NestFactory.create(ComplianceModule);
-  await app.listen(process.env.port ?? 3000);
-}
-bootstrap();
