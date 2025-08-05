@@ -139,20 +139,6 @@ services:
       - qms-network
     restart: unless-stopped
 
-  notifs:
-    container_name: qms-notifs
-    build:
-      context: .
-      dockerfile: apps/notifs/Dockerfile
-      ports:
-      - "3008:3008"
-    env_file: .env
-    depends_on:
-      - rabbitmq
-    networks:
-      - qms-network
-    restart: unless-stopped
-
   report:
     container_name: qms-report
     build:
