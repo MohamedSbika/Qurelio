@@ -11,15 +11,8 @@ export default defineConfig({
       },
     }),
   ],
-  // server: {
-  //   proxy: {
-  //     '/iso-standards':{
-  //     target: 'http://localhost:3001',
-  //       changeOrigin: true,
-  //       secure: false,
-      
-  //   },
-  //   }
-    
-  // }
-})
+  server: {
+    port: 5173, 
+    open: true,
+  },
+});

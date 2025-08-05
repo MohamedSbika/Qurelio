@@ -7,7 +7,8 @@ dotenv.config(); // Load environment variables from .env file
 
 async function bootstrap() {
 
-  const app = await NestFactory.createMicroservice<MicroserviceOptions>(NotifsModule, {
+  const app = await NestFactory.create(NotifsModule);
+  app.connectMicroservice<MicroserviceOptions>({
     transport: Transport.RMQ,
     options: {
       urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@localhost:5672'], 
@@ -36,8 +37,10 @@ async function bootstrap() {
   );
   console.log(process.env.MONGO_URI);
   // Use the microservice transport instead of an HTTP listener
-  await app.listen();  // Ensure it's listening for RMQ and not HTTP
-  console.log('Notif microservice is listening on RabbitMQ');
+  await app.startAllMicroservices();
+  const port = 3008;
+  await app.listen(port); 
+   console.log('Notif microservice is listening on RabbitMQ');
   const logger = new Logger('Bootstrap');
   logger.log('Connecting to RabbitMQ...');
 
