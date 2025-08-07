@@ -10,7 +10,6 @@ import { IngestionController } from './ingestion/ingestion.controller';
 import { ChatbotModule } from './chatbot/chatbot.module';
 import { EventModule } from './event/event.module';
 import { ReportModule } from './report/report.module';
-import { NotifsModule } from './notifs/notifs.module';
 import { DocumentsModule } from './documents/documents.module';
 
 @Module({
@@ -19,9 +18,16 @@ import { DocumentsModule } from './documents/documents.module';
       isGlobal: true,
       envFilePath: '.env',
     }),
-    AuditModule, DatabaseModule, AuthModule, IngestionModule, ChatbotModule, EventModule, ReportModule, NotifsModule, DocumentsModule
+    AuditModule,
+    DatabaseModule,
+    AuthModule,
+    IngestionModule,
+    ChatbotModule,
+    EventModule,
+    ReportModule,
+    DocumentsModule,
   ],
-  controllers: [ ],
+  controllers: [],
   providers: [],
 })
 export class GatewayModule {}

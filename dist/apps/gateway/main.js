@@ -4325,99 +4325,6 @@ exports.IngestionService = IngestionService = IngestionService_1 = __decorate([
 
 /***/ }),
 
-/***/ "./apps/gateway/src/notifs/notifs.controller.ts":
-/*!******************************************************!*\
-  !*** ./apps/gateway/src/notifs/notifs.controller.ts ***!
-  \******************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-var _a;
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.NotifsController = void 0;
-const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
-const notifs_service_1 = __webpack_require__(/*! ./notifs.service */ "./apps/gateway/src/notifs/notifs.service.ts");
-let NotifsController = class NotifsController {
-    notifsService;
-    constructor(notifsService) {
-        this.notifsService = notifsService;
-    }
-};
-exports.NotifsController = NotifsController;
-exports.NotifsController = NotifsController = __decorate([
-    (0, common_1.Controller)('notifs'),
-    __metadata("design:paramtypes", [typeof (_a = typeof notifs_service_1.NotifsService !== "undefined" && notifs_service_1.NotifsService) === "function" ? _a : Object])
-], NotifsController);
-
-
-/***/ }),
-
-/***/ "./apps/gateway/src/notifs/notifs.module.ts":
-/*!**************************************************!*\
-  !*** ./apps/gateway/src/notifs/notifs.module.ts ***!
-  \**************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.NotifsModule = void 0;
-const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
-const notifs_service_1 = __webpack_require__(/*! ./notifs.service */ "./apps/gateway/src/notifs/notifs.service.ts");
-const notifs_controller_1 = __webpack_require__(/*! ./notifs.controller */ "./apps/gateway/src/notifs/notifs.controller.ts");
-let NotifsModule = class NotifsModule {
-};
-exports.NotifsModule = NotifsModule;
-exports.NotifsModule = NotifsModule = __decorate([
-    (0, common_1.Module)({
-        controllers: [notifs_controller_1.NotifsController],
-        providers: [notifs_service_1.NotifsService],
-    })
-], NotifsModule);
-
-
-/***/ }),
-
-/***/ "./apps/gateway/src/notifs/notifs.service.ts":
-/*!***************************************************!*\
-  !*** ./apps/gateway/src/notifs/notifs.service.ts ***!
-  \***************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.NotifsService = void 0;
-const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
-let NotifsService = class NotifsService {
-};
-exports.NotifsService = NotifsService;
-exports.NotifsService = NotifsService = __decorate([
-    (0, common_1.Injectable)()
-], NotifsService);
-
-
-/***/ }),
-
 /***/ "./apps/gateway/src/qms_dashboard_api_gateway.module.ts":
 /*!**************************************************************!*\
   !*** ./apps/gateway/src/qms_dashboard_api_gateway.module.ts ***!
@@ -4442,7 +4349,6 @@ const ingestion_module_1 = __webpack_require__(/*! ./ingestion/ingestion.module 
 const chatbot_module_1 = __webpack_require__(/*! ./chatbot/chatbot.module */ "./apps/gateway/src/chatbot/chatbot.module.ts");
 const event_module_1 = __webpack_require__(/*! ./event/event.module */ "./apps/gateway/src/event/event.module.ts");
 const report_module_1 = __webpack_require__(/*! ./report/report.module */ "./apps/gateway/src/report/report.module.ts");
-const notifs_module_1 = __webpack_require__(/*! ./notifs/notifs.module */ "./apps/gateway/src/notifs/notifs.module.ts");
 const documents_module_1 = __webpack_require__(/*! ./documents/documents.module */ "./apps/gateway/src/documents/documents.module.ts");
 let GatewayModule = class GatewayModule {
 };
@@ -4454,7 +4360,14 @@ exports.GatewayModule = GatewayModule = __decorate([
                 isGlobal: true,
                 envFilePath: '.env',
             }),
-            audit_module_1.AuditModule, database_1.DatabaseModule, auth_module_1.AuthModule, ingestion_module_1.IngestionModule, chatbot_module_1.ChatbotModule, event_module_1.EventModule, report_module_1.ReportModule, notifs_module_1.NotifsModule, documents_module_1.DocumentsModule
+            audit_module_1.AuditModule,
+            database_1.DatabaseModule,
+            auth_module_1.AuthModule,
+            ingestion_module_1.IngestionModule,
+            chatbot_module_1.ChatbotModule,
+            event_module_1.EventModule,
+            report_module_1.ReportModule,
+            documents_module_1.DocumentsModule,
         ],
         controllers: [],
         providers: [],

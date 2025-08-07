@@ -2284,7 +2284,8 @@ const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const dotenv = __webpack_require__(/*! dotenv */ "dotenv");
 dotenv.config();
 async function bootstrap() {
-    const app = await core_1.NestFactory.createMicroservice(audit_module_1.AuditModule, {
+    const app = await core_1.NestFactory.create(audit_module_1.AuditModule);
+    app.connectMicroservice({
         transport: microservices_1.Transport.RMQ,
         options: {
             urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@localhost:5672'],
@@ -2306,7 +2307,9 @@ async function bootstrap() {
         forbidNonWhitelisted: true,
     }));
     console.log(process.env.MONGO_URI);
-    await app.listen();
+    await app.startAllMicroservices();
+    const port = process.env.AUDIT_PORT || 3003;
+    await app.listen(port);
     console.log('Audit microservice is listening on RabbitMQ');
     const logger = new common_1.Logger('Bootstrap');
     logger.log('Connecting to RabbitMQ...');
