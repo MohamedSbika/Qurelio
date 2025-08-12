@@ -15,9 +15,9 @@ const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
             {/* Column 1: Brand */}
             <div>
-                <h3 className="text-xl font-bold mb-4">ISO Excellence</h3>
+                <h3 className="text-xl font-bold mb-4">Querlio</h3>
                 <p className="text-gray-400 text-sm">
-                    Simplifying compliance, empowering growth.
+                    Empowering tomorrow's systems, today.
                 </p>
             </div>
             {/* Column 2: Quick Links */}
