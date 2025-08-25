@@ -2,9 +2,9 @@
 import { Controller, Logger } from '@nestjs/common';
 import { MessagePattern, Payload } from '@nestjs/microservices';
 import { IngestionService } from './ingestion.service';
-import { IngestFilesDto } from './dtos/ingest-files.dto';
-import { IngestDocumentDto } from './dtos/ingest-document.dto';
-import { UploadFilesDto } from './dtos/upload-files.dto';
+import { IngestFilesDto } from '../../../libs/dtos/ingestion/ingest-files.dto';
+import { IngestDocumentDto } from '../../../libs/dtos/ingestion/ingest-document.dto';
+import { UploadFilesDto } from '../../../libs/dtos/ingestion/upload-files.dto';
 
 @Controller()
 export class IngestionController {

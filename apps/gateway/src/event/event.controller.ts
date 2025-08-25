@@ -1,6 +1,6 @@
 import { Body, Controller, Delete, Get, Param, Post, Put } from '@nestjs/common';
 import { EventService } from './event.service';
-import { CreateEventDto } from 'apps/event/src/dtos/create-event.dto';
+import { CreateEventDto } from 'libs/dtos/event/create-event.dto';
 
 @Controller('event')
 export class EventController {

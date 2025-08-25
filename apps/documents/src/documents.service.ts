@@ -2,9 +2,9 @@ import { Injectable, NotFoundException, Logger } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
 import { Model } from 'mongoose';
 import { v4 as uuidv4 } from 'uuid';
-import { FileDocument, File } from './Schemas/document.schema'; // Corrected import
+import { FileDocument, File } from '../../../libs/Schemas/document.schema'; // Corrected import
 import { AzureStorageService } from 'libs/shared/azure-blob.service';
-import { IsoStandardDocument } from 'apps/audit/src/iso_standards/schemas/iso_standard.schema';
+import { IsoStandardDocument } from 'libs/Schemas/iso_standard.schema';
 
 type FileInput = {
   originalname: string;

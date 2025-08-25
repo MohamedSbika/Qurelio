@@ -1,9 +1,9 @@
 import { BadRequestException, Controller, UnauthorizedException, UseGuards } from '@nestjs/common';
 import { MessagePattern, Payload } from '@nestjs/microservices';
 import { UsersService } from './users.service';
-import { Role } from '../enums/Role.enum';
-import { createUserDto } from './dtos/createuser.dto';
-import { updateUserDto } from './dtos/updateUser.dto';
+import { Role } from '../../../../libs/dtos/auth/enums/Role.enum';
+import { createUserDto } from '../../../../libs/dtos/auth/createuser.dto';
+import { updateUserDto } from '../../../../libs/dtos/auth/updateUser.dto';
 
 
 @Controller()

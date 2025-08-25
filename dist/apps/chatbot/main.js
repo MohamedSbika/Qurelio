@@ -169,9 +169,6 @@ let ChatbotService = ChatbotService_1 = class ChatbotService {
             model: 'embedding-001',
             apiKey: API_KEY,
         });
-        const chromaClient = new chromadb_1.ChromaClient({
-            path: 'http://localhost:8000',
-        });
         this.vectorStore = new chroma_1.Chroma(this.embeddings, {
             url: 'http://localhost:8000',
             collectionName: 'my_rag_free_collection',
@@ -211,40 +208,60 @@ let ChatbotService = ChatbotService_1 = class ChatbotService {
         }
     }
     async getChatResponse(question, language) {
-        this.logger.log('Processing question for RAG:', question, 'Language:', language);
+        this.logger.log('Processing question:', question);
         try {
-            const relevantDocuments = await this.retriever.invoke(question);
-            const context = relevantDocuments.map(doc => doc.pageContent).join("\n\n");
-            if (!context) {
-                this.logger.warn('No relevant context found for question:', question);
-                return "Sorry, I couldn't find relevant information in my knowledge base to answer this question. (Please ingest relevant data if not already done)";
-            }
-            this.logger.debug('Retrieved context: ' + context.substring(0, Math.min(context.length, 200)) + '...');
-            const promptTemplate = prompts_1.PromptTemplate.fromTemplate(`
-          Using only the context below, answer the question.
-          If the answer is not in the context, clearly state that you cannot find it with the available information.
-          Be concise, direct, and helpful.
-          IMPORTANT: Always answer in the same language as the question, even if the context is in another language.
+            const scoreThreshold = 0.5;
+            const resultsWithScores = await this.vectorStore.similaritySearchWithScore(question, 3);
+            this.logger.debug(`Retrieved ${resultsWithScores.length} results with scores.`);
+            const relevantDocuments = resultsWithScores.filter(([doc, score]) => score < scoreThreshold);
+            this.logger.log(`Found ${relevantDocuments.length} documents meeting the score threshold of < ${scoreThreshold}.`);
+            if (relevantDocuments.length === 0) {
+                this.logger.log('No relevant context found after filtering. Switching to general conversation mode.');
+                const generalPromptTemplate = prompts_1.PromptTemplate.fromTemplate(`
+            You are a helpful and friendly assistant. Answer the user's question.
+            IMPORTANT: Always answer in the same language as the question.
 
-          Context:
-          {context}
-
-          Question: {question}
-
-          Answer:
+            Question: {question}
+            Answer:
         `);
-            const chain = runnables_1.RunnableSequence.from([
-                {
-                    context: async (input) => context,
-                    question: (input) => input.question,
-                },
-                promptTemplate,
-                this.llm,
-                new output_parsers_1.StringOutputParser(),
-            ]);
-            const result = await chain.invoke({ question });
-            this.logger.log('Generated response.');
-            return result;
+                const generalChain = runnables_1.RunnableSequence.from([
+                    generalPromptTemplate,
+                    this.llm,
+                    new output_parsers_1.StringOutputParser(),
+                ]);
+                const result = await generalChain.invoke({ question });
+                this.logger.log('Generated general response.');
+                return result;
+            }
+            else {
+                this.logger.log('Relevant context found. Proceeding with RAG.');
+                const context = relevantDocuments.map(([doc, score]) => doc.pageContent).join("\n\n");
+                this.logger.debug('Retrieved context: ' + context.substring(0, 200) + '...');
+                const ragPromptTemplate = prompts_1.PromptTemplate.fromTemplate(`
+            Using only the context below, answer the question.
+            If the answer is not in the context, clearly state that you cannot find it with the available information.
+            Be concise, direct, and helpful.
+            IMPORTANT: Always answer in the same language as the question.
+
+            Context:
+            {context}
+
+            Question: {question}
+            Answer:
+        `);
+                const ragChain = runnables_1.RunnableSequence.from([
+                    {
+                        context: () => context,
+                        question: (input) => input.question,
+                    },
+                    ragPromptTemplate,
+                    this.llm,
+                    new output_parsers_1.StringOutputParser(),
+                ]);
+                const result = await ragChain.invoke({ question });
+                this.logger.log('Generated RAG response.');
+                return result;
+            }
         }
         catch (error) {
             this.logger.error('Error during LLM invocation or retrieval:', error.message, error.stack);
@@ -413,10 +430,12 @@ const dotenv = __webpack_require__(/*! dotenv */ "dotenv");
 const chatbot_module_1 = __webpack_require__(/*! ./chatbot.module */ "./apps/chatbot/src/chatbot.module.ts");
 dotenv.config();
 async function bootstrap() {
-    const app = await core_1.NestFactory.createMicroservice(chatbot_module_1.ChatbotModule, {
+    const app = await core_1.NestFactory.create(chatbot_module_1.ChatbotModule);
+    app.connectMicroservice({
         transport: microservices_1.Transport.RMQ,
         options: {
-            urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@localhost:5672'], queue: 'chatbot_queue',
+            urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@localhost:5672'],
+            queue: 'chatbot_queue',
             noAck: false,
             queueOptions: {
                 durable: true,
@@ -433,7 +452,9 @@ async function bootstrap() {
         forbidNonWhitelisted: true,
     }));
     console.log(process.env.MONGO_URI);
-    await app.listen();
+    await app.startAllMicroservices();
+    const port = process.env.CHATBOT_PORT || 3004;
+    await app.listen(port);
     console.log('Chatbot microservice is listening on RabbitMQ');
     const logger = new common_1.Logger('Bootstrap');
     logger.log('Connecting to RabbitMQ...');

@@ -27,7 +27,7 @@ exports.ArticleController = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const microservices_1 = __webpack_require__(/*! @nestjs/microservices */ "@nestjs/microservices");
 const article_service_1 = __webpack_require__(/*! ./article.service */ "./apps/audit/src/article/article.service.ts");
-const create_article_dto_1 = __webpack_require__(/*! ./dto/create-article.dto */ "./apps/audit/src/article/dto/create-article.dto.ts");
+const create_article_dto_1 = __webpack_require__(/*! ../../../../libs/dtos/audit/create-article.dto */ "./libs/dtos/audit/create-article.dto.ts");
 let ArticleController = class ArticleController {
     articleService;
     constructor(articleService) {
@@ -123,8 +123,8 @@ const article_service_1 = __webpack_require__(/*! ./article.service */ "./apps/a
 const article_controller_1 = __webpack_require__(/*! ./article.controller */ "./apps/audit/src/article/article.controller.ts");
 const database_1 = __webpack_require__(/*! database/database */ "./libs/database/src/index.ts");
 const microservices_1 = __webpack_require__(/*! @nestjs/microservices */ "@nestjs/microservices");
-const chapter_schema_1 = __webpack_require__(/*! ../chapter/schemas/chapter.schema */ "./apps/audit/src/chapter/schemas/chapter.schema.ts");
-const article_schema_1 = __webpack_require__(/*! ./schemas/article.schema */ "./apps/audit/src/article/schemas/article.schema.ts");
+const chapter_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/chapter.schema */ "./libs/Schemas/chapter.schema.ts");
+const article_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/article.schema */ "./libs/Schemas/article.schema.ts");
 const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
 let ArticleModule = class ArticleModule {
 };
@@ -181,8 +181,8 @@ exports.ArticleService = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
 const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
-const article_schema_1 = __webpack_require__(/*! ./schemas/article.schema */ "./apps/audit/src/article/schemas/article.schema.ts");
-const chapter_schema_1 = __webpack_require__(/*! ../chapter/schemas/chapter.schema */ "./apps/audit/src/chapter/schemas/chapter.schema.ts");
+const article_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/article.schema */ "./libs/Schemas/article.schema.ts");
+const chapter_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/chapter.schema */ "./libs/Schemas/chapter.schema.ts");
 let ArticleService = class ArticleService {
     articleModel;
     chapterModel;
@@ -262,97 +262,6 @@ exports.ArticleService = ArticleService = __decorate([
     __param(1, (0, mongoose_1.InjectModel)(chapter_schema_1.Chapter.name)),
     __metadata("design:paramtypes", [typeof (_a = typeof mongoose_2.Model !== "undefined" && mongoose_2.Model) === "function" ? _a : Object, typeof (_b = typeof mongoose_2.Model !== "undefined" && mongoose_2.Model) === "function" ? _b : Object])
 ], ArticleService);
-
-
-/***/ }),
-
-/***/ "./apps/audit/src/article/dto/create-article.dto.ts":
-/*!**********************************************************!*\
-  !*** ./apps/audit/src/article/dto/create-article.dto.ts ***!
-  \**********************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.CreateArticleDto = void 0;
-const class_validator_1 = __webpack_require__(/*! class-validator */ "class-validator");
-class CreateArticleDto {
-    num;
-    name;
-    chapterId;
-}
-exports.CreateArticleDto = CreateArticleDto;
-__decorate([
-    (0, class_validator_1.IsNumber)(),
-    (0, class_validator_1.IsNotEmpty)(),
-    __metadata("design:type", Number)
-], CreateArticleDto.prototype, "num", void 0);
-__decorate([
-    (0, class_validator_1.IsString)(),
-    (0, class_validator_1.IsNotEmpty)(),
-    __metadata("design:type", String)
-], CreateArticleDto.prototype, "name", void 0);
-__decorate([
-    (0, class_validator_1.IsMongoId)(),
-    (0, class_validator_1.IsNotEmpty)(),
-    __metadata("design:type", String)
-], CreateArticleDto.prototype, "chapterId", void 0);
-
-
-/***/ }),
-
-/***/ "./apps/audit/src/article/schemas/article.schema.ts":
-/*!**********************************************************!*\
-  !*** ./apps/audit/src/article/schemas/article.schema.ts ***!
-  \**********************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-var _a;
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.ArticleSchema = exports.Article = void 0;
-const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
-const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
-let Article = class Article {
-    num;
-    name;
-    chapter;
-};
-exports.Article = Article;
-__decorate([
-    (0, mongoose_1.Prop)({ required: true }),
-    __metadata("design:type", Number)
-], Article.prototype, "num", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ required: true }),
-    __metadata("design:type", String)
-], Article.prototype, "name", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ type: mongoose_2.Types.ObjectId, ref: 'Chapter', required: false }),
-    __metadata("design:type", typeof (_a = typeof mongoose_2.Types !== "undefined" && mongoose_2.Types.ObjectId) === "function" ? _a : Object)
-], Article.prototype, "chapter", void 0);
-exports.Article = Article = __decorate([
-    (0, mongoose_1.Schema)({ timestamps: true })
-], Article);
-exports.ArticleSchema = mongoose_1.SchemaFactory.createForClass(Article);
 
 
 /***/ }),
@@ -516,7 +425,7 @@ exports.ChaptersController = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const microservices_1 = __webpack_require__(/*! @nestjs/microservices */ "@nestjs/microservices");
 const chapter_service_1 = __webpack_require__(/*! ./chapter.service */ "./apps/audit/src/chapter/chapter.service.ts");
-const create_chapter_dto_1 = __webpack_require__(/*! ./dto/create-chapter.dto */ "./apps/audit/src/chapter/dto/create-chapter.dto.ts");
+const create_chapter_dto_1 = __webpack_require__(/*! ../../../../libs/dtos/audit/create-chapter.dto */ "./libs/dtos/audit/create-chapter.dto.ts");
 let ChaptersController = class ChaptersController {
     chapterService;
     constructor(chapterService) {
@@ -611,10 +520,10 @@ exports.ChapterModule = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const microservices_1 = __webpack_require__(/*! @nestjs/microservices */ "@nestjs/microservices");
 const database_1 = __webpack_require__(/*! database/database */ "./libs/database/src/index.ts");
-const chapter_schema_1 = __webpack_require__(/*! ./schemas/chapter.schema */ "./apps/audit/src/chapter/schemas/chapter.schema.ts");
+const chapter_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/chapter.schema */ "./libs/Schemas/chapter.schema.ts");
 const chapter_controller_1 = __webpack_require__(/*! ./chapter.controller */ "./apps/audit/src/chapter/chapter.controller.ts");
 const chapter_service_1 = __webpack_require__(/*! ./chapter.service */ "./apps/audit/src/chapter/chapter.service.ts");
-const iso_standard_schema_1 = __webpack_require__(/*! ../iso_standards/schemas/iso_standard.schema */ "./apps/audit/src/iso_standards/schemas/iso_standard.schema.ts");
+const iso_standard_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/iso_standard.schema */ "./libs/Schemas/iso_standard.schema.ts");
 const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
 let ChapterModule = class ChapterModule {
 };
@@ -672,8 +581,8 @@ exports.ChapterService = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
 const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
-const chapter_schema_1 = __webpack_require__(/*! ./schemas/chapter.schema */ "./apps/audit/src/chapter/schemas/chapter.schema.ts");
-const iso_standard_schema_1 = __webpack_require__(/*! ../iso_standards/schemas/iso_standard.schema */ "./apps/audit/src/iso_standards/schemas/iso_standard.schema.ts");
+const chapter_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/chapter.schema */ "./libs/Schemas/chapter.schema.ts");
+const iso_standard_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/iso_standard.schema */ "./libs/Schemas/iso_standard.schema.ts");
 let ChapterService = class ChapterService {
     chapterModel;
     isoStandardModel;
@@ -775,97 +684,6 @@ exports.ChapterService = ChapterService = __decorate([
 
 /***/ }),
 
-/***/ "./apps/audit/src/chapter/dto/create-chapter.dto.ts":
-/*!**********************************************************!*\
-  !*** ./apps/audit/src/chapter/dto/create-chapter.dto.ts ***!
-  \**********************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.CreateChapterDto = void 0;
-const class_validator_1 = __webpack_require__(/*! class-validator */ "class-validator");
-class CreateChapterDto {
-    num;
-    name;
-    isoStandardId;
-}
-exports.CreateChapterDto = CreateChapterDto;
-__decorate([
-    (0, class_validator_1.IsNumber)(),
-    (0, class_validator_1.IsNotEmpty)(),
-    __metadata("design:type", Number)
-], CreateChapterDto.prototype, "num", void 0);
-__decorate([
-    (0, class_validator_1.IsString)(),
-    (0, class_validator_1.IsNotEmpty)(),
-    __metadata("design:type", String)
-], CreateChapterDto.prototype, "name", void 0);
-__decorate([
-    (0, class_validator_1.IsNotEmpty)(),
-    (0, class_validator_1.IsMongoId)(),
-    __metadata("design:type", String)
-], CreateChapterDto.prototype, "isoStandardId", void 0);
-
-
-/***/ }),
-
-/***/ "./apps/audit/src/chapter/schemas/chapter.schema.ts":
-/*!**********************************************************!*\
-  !*** ./apps/audit/src/chapter/schemas/chapter.schema.ts ***!
-  \**********************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-var _a;
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.ChapterSchema = exports.Chapter = void 0;
-const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
-const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
-let Chapter = class Chapter {
-    num;
-    name;
-    isoStandard;
-};
-exports.Chapter = Chapter;
-__decorate([
-    (0, mongoose_1.Prop)({ required: true }),
-    __metadata("design:type", Number)
-], Chapter.prototype, "num", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ required: true }),
-    __metadata("design:type", String)
-], Chapter.prototype, "name", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ type: mongoose_2.Types.ObjectId, ref: 'IsoStandard', required: false }),
-    __metadata("design:type", typeof (_a = typeof mongoose_2.Types !== "undefined" && mongoose_2.Types.ObjectId) === "function" ? _a : Object)
-], Chapter.prototype, "isoStandard", void 0);
-exports.Chapter = Chapter = __decorate([
-    (0, mongoose_1.Schema)({ timestamps: true })
-], Chapter);
-exports.ChapterSchema = mongoose_1.SchemaFactory.createForClass(Chapter);
-
-
-/***/ }),
-
 /***/ "./apps/audit/src/comments/comments.controller.ts":
 /*!********************************************************!*\
   !*** ./apps/audit/src/comments/comments.controller.ts ***!
@@ -890,7 +708,7 @@ Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.CommentsController = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const comments_service_1 = __webpack_require__(/*! ./comments.service */ "./apps/audit/src/comments/comments.service.ts");
-const create_comment_dto_1 = __webpack_require__(/*! ./dto/create-comment.dto */ "./apps/audit/src/comments/dto/create-comment.dto.ts");
+const create_comment_dto_1 = __webpack_require__(/*! ../../../../libs/dtos/audit/create-comment.dto */ "./libs/dtos/audit/create-comment.dto.ts");
 const microservices_1 = __webpack_require__(/*! @nestjs/microservices */ "@nestjs/microservices");
 let CommentsController = class CommentsController {
     commentsService;
@@ -975,7 +793,7 @@ exports.CommentsModule = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const comments_service_1 = __webpack_require__(/*! ./comments.service */ "./apps/audit/src/comments/comments.service.ts");
 const comments_controller_1 = __webpack_require__(/*! ./comments.controller */ "./apps/audit/src/comments/comments.controller.ts");
-const comment_schema_1 = __webpack_require__(/*! ./shemas/comment.schema */ "./apps/audit/src/comments/shemas/comment.schema.ts");
+const comment_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/comment.schema */ "./libs/Schemas/comment.schema.ts");
 const database_1 = __webpack_require__(/*! database/database */ "./libs/database/src/index.ts");
 const microservices_1 = __webpack_require__(/*! @nestjs/microservices */ "@nestjs/microservices");
 const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
@@ -1034,7 +852,7 @@ exports.CommentsService = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
 const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
-const comment_schema_1 = __webpack_require__(/*! ./shemas/comment.schema */ "./apps/audit/src/comments/shemas/comment.schema.ts");
+const comment_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/comment.schema */ "./libs/Schemas/comment.schema.ts");
 let CommentsService = class CommentsService {
     commentModel;
     constructor(commentModel) {
@@ -1067,151 +885,6 @@ exports.CommentsService = CommentsService = __decorate([
 
 /***/ }),
 
-/***/ "./apps/audit/src/comments/dto/create-comment.dto.ts":
-/*!***********************************************************!*\
-  !*** ./apps/audit/src/comments/dto/create-comment.dto.ts ***!
-  \***********************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.CreateCommentDto = void 0;
-const class_validator_1 = __webpack_require__(/*! class-validator */ "class-validator");
-class CreateCommentDto {
-    text;
-    author;
-    relatedTo;
-}
-exports.CreateCommentDto = CreateCommentDto;
-__decorate([
-    (0, class_validator_1.IsString)(),
-    __metadata("design:type", String)
-], CreateCommentDto.prototype, "text", void 0);
-__decorate([
-    (0, class_validator_1.IsString)(),
-    __metadata("design:type", String)
-], CreateCommentDto.prototype, "author", void 0);
-__decorate([
-    (0, class_validator_1.IsString)(),
-    __metadata("design:type", String)
-], CreateCommentDto.prototype, "relatedTo", void 0);
-
-
-/***/ }),
-
-/***/ "./apps/audit/src/comments/shemas/comment.schema.ts":
-/*!**********************************************************!*\
-  !*** ./apps/audit/src/comments/shemas/comment.schema.ts ***!
-  \**********************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.CommentSchema = exports.Comment = void 0;
-const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
-let Comment = class Comment {
-    text;
-    author;
-    relatedTo;
-};
-exports.Comment = Comment;
-__decorate([
-    (0, mongoose_1.Prop)({ required: true, trim: true }),
-    __metadata("design:type", String)
-], Comment.prototype, "text", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ required: true, trim: true }),
-    __metadata("design:type", String)
-], Comment.prototype, "author", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ required: true, trim: true }),
-    __metadata("design:type", String)
-], Comment.prototype, "relatedTo", void 0);
-exports.Comment = Comment = __decorate([
-    (0, mongoose_1.Schema)({
-        timestamps: true,
-    })
-], Comment);
-exports.CommentSchema = mongoose_1.SchemaFactory.createForClass(Comment);
-
-
-/***/ }),
-
-/***/ "./apps/audit/src/iso_standards/dto/create-iso_standard.dto.ts":
-/*!*********************************************************************!*\
-  !*** ./apps/audit/src/iso_standards/dto/create-iso_standard.dto.ts ***!
-  \*********************************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.CreateIsoStandardDto = void 0;
-const class_validator_1 = __webpack_require__(/*! class-validator */ "class-validator");
-class CreateIsoStandardDto {
-    name;
-    description;
-    version;
-    category;
-    requirements;
-}
-exports.CreateIsoStandardDto = CreateIsoStandardDto;
-__decorate([
-    (0, class_validator_1.IsString)(),
-    (0, class_validator_1.IsNotEmpty)(),
-    __metadata("design:type", String)
-], CreateIsoStandardDto.prototype, "name", void 0);
-__decorate([
-    (0, class_validator_1.IsString)(),
-    (0, class_validator_1.IsNotEmpty)(),
-    __metadata("design:type", String)
-], CreateIsoStandardDto.prototype, "description", void 0);
-__decorate([
-    (0, class_validator_1.IsString)(),
-    (0, class_validator_1.IsNotEmpty)(),
-    __metadata("design:type", String)
-], CreateIsoStandardDto.prototype, "version", void 0);
-__decorate([
-    (0, class_validator_1.IsString)(),
-    (0, class_validator_1.IsNotEmpty)(),
-    __metadata("design:type", String)
-], CreateIsoStandardDto.prototype, "category", void 0);
-__decorate([
-    (0, class_validator_1.IsArray)(),
-    (0, class_validator_1.IsString)({ each: true }),
-    (0, class_validator_1.IsNotEmpty)(),
-    __metadata("design:type", Array)
-], CreateIsoStandardDto.prototype, "requirements", void 0);
-
-
-/***/ }),
-
 /***/ "./apps/audit/src/iso_standards/iso_standards.controller.ts":
 /*!******************************************************************!*\
   !*** ./apps/audit/src/iso_standards/iso_standards.controller.ts ***!
@@ -1237,7 +910,7 @@ exports.IsoStandardsController = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const microservices_1 = __webpack_require__(/*! @nestjs/microservices */ "@nestjs/microservices");
 const iso_standards_service_1 = __webpack_require__(/*! ./iso_standards.service */ "./apps/audit/src/iso_standards/iso_standards.service.ts");
-const create_iso_standard_dto_1 = __webpack_require__(/*! ./dto/create-iso_standard.dto */ "./apps/audit/src/iso_standards/dto/create-iso_standard.dto.ts");
+const create_iso_standard_dto_1 = __webpack_require__(/*! ../../../../libs/dtos/audit/create-iso_standard.dto */ "./libs/dtos/audit/create-iso_standard.dto.ts");
 let IsoStandardsController = class IsoStandardsController {
     isoStandardsService;
     constructor(isoStandardsService) {
@@ -1321,7 +994,7 @@ exports.IsoStandardsModule = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const iso_standards_service_1 = __webpack_require__(/*! ./iso_standards.service */ "./apps/audit/src/iso_standards/iso_standards.service.ts");
 const iso_standards_controller_1 = __webpack_require__(/*! ./iso_standards.controller */ "./apps/audit/src/iso_standards/iso_standards.controller.ts");
-const iso_standard_schema_1 = __webpack_require__(/*! ./schemas/iso_standard.schema */ "./apps/audit/src/iso_standards/schemas/iso_standard.schema.ts");
+const iso_standard_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/iso_standard.schema */ "./libs/Schemas/iso_standard.schema.ts");
 const microservices_1 = __webpack_require__(/*! @nestjs/microservices */ "@nestjs/microservices");
 const database_1 = __webpack_require__(/*! database/database */ "./libs/database/src/index.ts");
 const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
@@ -1379,7 +1052,7 @@ var _a;
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.IsoStandardsService = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
-const iso_standard_schema_1 = __webpack_require__(/*! ./schemas/iso_standard.schema */ "./apps/audit/src/iso_standards/schemas/iso_standard.schema.ts");
+const iso_standard_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/iso_standard.schema */ "./libs/Schemas/iso_standard.schema.ts");
 const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
 const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
 let IsoStandardsService = class IsoStandardsService {
@@ -1434,123 +1107,6 @@ exports.IsoStandardsService = IsoStandardsService = __decorate([
 
 /***/ }),
 
-/***/ "./apps/audit/src/iso_standards/schemas/iso_standard.schema.ts":
-/*!*********************************************************************!*\
-  !*** ./apps/audit/src/iso_standards/schemas/iso_standard.schema.ts ***!
-  \*********************************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.IsoStandardSchema = exports.IsoStandard = void 0;
-const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
-let IsoStandard = class IsoStandard {
-    name;
-    description;
-    version;
-    category;
-    requirements;
-};
-exports.IsoStandard = IsoStandard;
-__decorate([
-    (0, mongoose_1.Prop)({ required: true }),
-    __metadata("design:type", String)
-], IsoStandard.prototype, "name", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ required: true }),
-    __metadata("design:type", String)
-], IsoStandard.prototype, "description", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ required: true }),
-    __metadata("design:type", String)
-], IsoStandard.prototype, "version", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ required: true }),
-    __metadata("design:type", String)
-], IsoStandard.prototype, "category", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ type: [String] }),
-    __metadata("design:type", Array)
-], IsoStandard.prototype, "requirements", void 0);
-exports.IsoStandard = IsoStandard = __decorate([
-    (0, mongoose_1.Schema)({ timestamps: true })
-], IsoStandard);
-exports.IsoStandardSchema = mongoose_1.SchemaFactory.createForClass(IsoStandard);
-
-
-/***/ }),
-
-/***/ "./apps/audit/src/questions/dto/create-question.dto.ts":
-/*!*************************************************************!*\
-  !*** ./apps/audit/src/questions/dto/create-question.dto.ts ***!
-  \*************************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-var _a, _b;
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.CreateQuestionDto = void 0;
-const class_validator_1 = __webpack_require__(/*! class-validator */ "class-validator");
-const question_schema_1 = __webpack_require__(/*! ../schemas/question.schema */ "./apps/audit/src/questions/schemas/question.schema.ts");
-const mongoose_1 = __webpack_require__(/*! mongoose */ "mongoose");
-class CreateQuestionDto {
-    number;
-    qst;
-    evaluation;
-    observation;
-    note;
-    articleId;
-}
-exports.CreateQuestionDto = CreateQuestionDto;
-__decorate([
-    (0, class_validator_1.IsNotEmpty)(),
-    __metadata("design:type", Number)
-], CreateQuestionDto.prototype, "number", void 0);
-__decorate([
-    (0, class_validator_1.IsNotEmpty)(),
-    (0, class_validator_1.IsString)(),
-    __metadata("design:type", String)
-], CreateQuestionDto.prototype, "qst", void 0);
-__decorate([
-    (0, class_validator_1.IsNotEmpty)(),
-    (0, class_validator_1.IsEnum)(question_schema_1.EvaluationStatus),
-    __metadata("design:type", typeof (_a = typeof question_schema_1.EvaluationStatus !== "undefined" && question_schema_1.EvaluationStatus) === "function" ? _a : Object)
-], CreateQuestionDto.prototype, "evaluation", void 0);
-__decorate([
-    (0, class_validator_1.IsOptional)(),
-    (0, class_validator_1.IsString)(),
-    __metadata("design:type", String)
-], CreateQuestionDto.prototype, "observation", void 0);
-__decorate([
-    (0, class_validator_1.IsOptional)(),
-    __metadata("design:type", Number)
-], CreateQuestionDto.prototype, "note", void 0);
-__decorate([
-    (0, class_validator_1.IsNotEmpty)(),
-    __metadata("design:type", typeof (_b = typeof mongoose_1.Types !== "undefined" && mongoose_1.Types.ObjectId) === "function" ? _b : Object)
-], CreateQuestionDto.prototype, "articleId", void 0);
-
-
-/***/ }),
-
 /***/ "./apps/audit/src/questions/questions.controller.ts":
 /*!**********************************************************!*\
   !*** ./apps/audit/src/questions/questions.controller.ts ***!
@@ -1576,7 +1132,7 @@ exports.QuestionsController = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const microservices_1 = __webpack_require__(/*! @nestjs/microservices */ "@nestjs/microservices");
 const questions_service_1 = __webpack_require__(/*! ./questions.service */ "./apps/audit/src/questions/questions.service.ts");
-const create_question_dto_1 = __webpack_require__(/*! ./dto/create-question.dto */ "./apps/audit/src/questions/dto/create-question.dto.ts");
+const create_question_dto_1 = __webpack_require__(/*! ../../../../libs/dtos/audit/create-question.dto */ "./libs/dtos/audit/create-question.dto.ts");
 let QuestionsController = class QuestionsController {
     questionsService;
     constructor(questionsService) {
@@ -1686,11 +1242,11 @@ const questions_service_1 = __webpack_require__(/*! ./questions.service */ "./ap
 const questions_controller_1 = __webpack_require__(/*! ./questions.controller */ "./apps/audit/src/questions/questions.controller.ts");
 const database_module_1 = __webpack_require__(/*! database/database/database.module */ "./libs/database/src/database.module.ts");
 const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
-const question_schema_1 = __webpack_require__(/*! ./schemas/question.schema */ "./apps/audit/src/questions/schemas/question.schema.ts");
+const question_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/question.schema */ "./libs/Schemas/question.schema.ts");
 const microservices_1 = __webpack_require__(/*! @nestjs/microservices */ "@nestjs/microservices");
-const article_schema_1 = __webpack_require__(/*! ../article/schemas/article.schema */ "./apps/audit/src/article/schemas/article.schema.ts");
-const chapter_schema_1 = __webpack_require__(/*! ../chapter/schemas/chapter.schema */ "./apps/audit/src/chapter/schemas/chapter.schema.ts");
-const iso_standard_schema_1 = __webpack_require__(/*! ../iso_standards/schemas/iso_standard.schema */ "./apps/audit/src/iso_standards/schemas/iso_standard.schema.ts");
+const article_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/article.schema */ "./libs/Schemas/article.schema.ts");
+const chapter_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/chapter.schema */ "./libs/Schemas/chapter.schema.ts");
+const iso_standard_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/iso_standard.schema */ "./libs/Schemas/iso_standard.schema.ts");
 const azure_blob_service_1 = __webpack_require__(/*! libs/shared/azure-blob.service */ "./libs/shared/azure-blob.service.ts");
 let QuestionsModule = class QuestionsModule {
 };
@@ -1747,7 +1303,7 @@ Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.QuestionsService = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
-const question_schema_1 = __webpack_require__(/*! ./schemas/question.schema */ "./apps/audit/src/questions/schemas/question.schema.ts");
+const question_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/question.schema */ "./libs/Schemas/question.schema.ts");
 const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
 const config_1 = __webpack_require__(/*! @nestjs/config */ "@nestjs/config");
 const azure_blob_service_1 = __webpack_require__(/*! libs/shared/azure-blob.service */ "./libs/shared/azure-blob.service.ts");
@@ -1871,10 +1427,206 @@ exports.QuestionsService = QuestionsService = __decorate([
 
 /***/ }),
 
-/***/ "./apps/audit/src/questions/schemas/question.schema.ts":
-/*!*************************************************************!*\
-  !*** ./apps/audit/src/questions/schemas/question.schema.ts ***!
-  \*************************************************************/
+/***/ "./libs/Schemas/article.schema.ts":
+/*!****************************************!*\
+  !*** ./libs/Schemas/article.schema.ts ***!
+  \****************************************/
+/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+
+
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+var _a;
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.ArticleSchema = exports.Article = void 0;
+const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
+const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
+let Article = class Article {
+    num;
+    name;
+    chapter;
+};
+exports.Article = Article;
+__decorate([
+    (0, mongoose_1.Prop)({ required: true }),
+    __metadata("design:type", Number)
+], Article.prototype, "num", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ required: true }),
+    __metadata("design:type", String)
+], Article.prototype, "name", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ type: mongoose_2.Types.ObjectId, ref: 'Chapter', required: false }),
+    __metadata("design:type", typeof (_a = typeof mongoose_2.Types !== "undefined" && mongoose_2.Types.ObjectId) === "function" ? _a : Object)
+], Article.prototype, "chapter", void 0);
+exports.Article = Article = __decorate([
+    (0, mongoose_1.Schema)({ timestamps: true })
+], Article);
+exports.ArticleSchema = mongoose_1.SchemaFactory.createForClass(Article);
+
+
+/***/ }),
+
+/***/ "./libs/Schemas/chapter.schema.ts":
+/*!****************************************!*\
+  !*** ./libs/Schemas/chapter.schema.ts ***!
+  \****************************************/
+/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+
+
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+var _a;
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.ChapterSchema = exports.Chapter = void 0;
+const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
+const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
+let Chapter = class Chapter {
+    num;
+    name;
+    isoStandard;
+};
+exports.Chapter = Chapter;
+__decorate([
+    (0, mongoose_1.Prop)({ required: true }),
+    __metadata("design:type", Number)
+], Chapter.prototype, "num", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ required: true }),
+    __metadata("design:type", String)
+], Chapter.prototype, "name", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ type: mongoose_2.Types.ObjectId, ref: 'IsoStandard', required: false }),
+    __metadata("design:type", typeof (_a = typeof mongoose_2.Types !== "undefined" && mongoose_2.Types.ObjectId) === "function" ? _a : Object)
+], Chapter.prototype, "isoStandard", void 0);
+exports.Chapter = Chapter = __decorate([
+    (0, mongoose_1.Schema)({ timestamps: true })
+], Chapter);
+exports.ChapterSchema = mongoose_1.SchemaFactory.createForClass(Chapter);
+
+
+/***/ }),
+
+/***/ "./libs/Schemas/comment.schema.ts":
+/*!****************************************!*\
+  !*** ./libs/Schemas/comment.schema.ts ***!
+  \****************************************/
+/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+
+
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.CommentSchema = exports.Comment = void 0;
+const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
+let Comment = class Comment {
+    text;
+    author;
+    relatedTo;
+};
+exports.Comment = Comment;
+__decorate([
+    (0, mongoose_1.Prop)({ required: true, trim: true }),
+    __metadata("design:type", String)
+], Comment.prototype, "text", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ required: true, trim: true }),
+    __metadata("design:type", String)
+], Comment.prototype, "author", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ required: true, trim: true }),
+    __metadata("design:type", String)
+], Comment.prototype, "relatedTo", void 0);
+exports.Comment = Comment = __decorate([
+    (0, mongoose_1.Schema)({
+        timestamps: true,
+    })
+], Comment);
+exports.CommentSchema = mongoose_1.SchemaFactory.createForClass(Comment);
+
+
+/***/ }),
+
+/***/ "./libs/Schemas/iso_standard.schema.ts":
+/*!*********************************************!*\
+  !*** ./libs/Schemas/iso_standard.schema.ts ***!
+  \*********************************************/
+/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+
+
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.IsoStandardSchema = exports.IsoStandard = void 0;
+const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
+let IsoStandard = class IsoStandard {
+    name;
+    description;
+    version;
+    category;
+    requirements;
+};
+exports.IsoStandard = IsoStandard;
+__decorate([
+    (0, mongoose_1.Prop)({ required: true }),
+    __metadata("design:type", String)
+], IsoStandard.prototype, "name", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ required: true }),
+    __metadata("design:type", String)
+], IsoStandard.prototype, "description", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ required: true }),
+    __metadata("design:type", String)
+], IsoStandard.prototype, "version", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ required: true }),
+    __metadata("design:type", String)
+], IsoStandard.prototype, "category", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ type: [String] }),
+    __metadata("design:type", Array)
+], IsoStandard.prototype, "requirements", void 0);
+exports.IsoStandard = IsoStandard = __decorate([
+    (0, mongoose_1.Schema)({ timestamps: true })
+], IsoStandard);
+exports.IsoStandardSchema = mongoose_1.SchemaFactory.createForClass(IsoStandard);
+
+
+/***/ }),
+
+/***/ "./libs/Schemas/question.schema.ts":
+/*!*****************************************!*\
+  !*** ./libs/Schemas/question.schema.ts ***!
+  \*****************************************/
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
@@ -2024,6 +1776,254 @@ var __exportStar = (this && this.__exportStar) || function(m, exports) {
 };
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 __exportStar(__webpack_require__(/*! ./database.module */ "./libs/database/src/database.module.ts"), exports);
+
+
+/***/ }),
+
+/***/ "./libs/dtos/audit/create-article.dto.ts":
+/*!***********************************************!*\
+  !*** ./libs/dtos/audit/create-article.dto.ts ***!
+  \***********************************************/
+/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+
+
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.CreateArticleDto = void 0;
+const class_validator_1 = __webpack_require__(/*! class-validator */ "class-validator");
+class CreateArticleDto {
+    num;
+    name;
+    chapterId;
+}
+exports.CreateArticleDto = CreateArticleDto;
+__decorate([
+    (0, class_validator_1.IsNumber)(),
+    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", Number)
+], CreateArticleDto.prototype, "num", void 0);
+__decorate([
+    (0, class_validator_1.IsString)(),
+    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", String)
+], CreateArticleDto.prototype, "name", void 0);
+__decorate([
+    (0, class_validator_1.IsMongoId)(),
+    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", String)
+], CreateArticleDto.prototype, "chapterId", void 0);
+
+
+/***/ }),
+
+/***/ "./libs/dtos/audit/create-chapter.dto.ts":
+/*!***********************************************!*\
+  !*** ./libs/dtos/audit/create-chapter.dto.ts ***!
+  \***********************************************/
+/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+
+
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.CreateChapterDto = void 0;
+const class_validator_1 = __webpack_require__(/*! class-validator */ "class-validator");
+class CreateChapterDto {
+    num;
+    name;
+    isoStandardId;
+}
+exports.CreateChapterDto = CreateChapterDto;
+__decorate([
+    (0, class_validator_1.IsNumber)(),
+    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", Number)
+], CreateChapterDto.prototype, "num", void 0);
+__decorate([
+    (0, class_validator_1.IsString)(),
+    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", String)
+], CreateChapterDto.prototype, "name", void 0);
+__decorate([
+    (0, class_validator_1.IsNotEmpty)(),
+    (0, class_validator_1.IsMongoId)(),
+    __metadata("design:type", String)
+], CreateChapterDto.prototype, "isoStandardId", void 0);
+
+
+/***/ }),
+
+/***/ "./libs/dtos/audit/create-comment.dto.ts":
+/*!***********************************************!*\
+  !*** ./libs/dtos/audit/create-comment.dto.ts ***!
+  \***********************************************/
+/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+
+
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.CreateCommentDto = void 0;
+const class_validator_1 = __webpack_require__(/*! class-validator */ "class-validator");
+class CreateCommentDto {
+    text;
+    author;
+    relatedTo;
+}
+exports.CreateCommentDto = CreateCommentDto;
+__decorate([
+    (0, class_validator_1.IsString)(),
+    __metadata("design:type", String)
+], CreateCommentDto.prototype, "text", void 0);
+__decorate([
+    (0, class_validator_1.IsString)(),
+    __metadata("design:type", String)
+], CreateCommentDto.prototype, "author", void 0);
+__decorate([
+    (0, class_validator_1.IsString)(),
+    __metadata("design:type", String)
+], CreateCommentDto.prototype, "relatedTo", void 0);
+
+
+/***/ }),
+
+/***/ "./libs/dtos/audit/create-iso_standard.dto.ts":
+/*!****************************************************!*\
+  !*** ./libs/dtos/audit/create-iso_standard.dto.ts ***!
+  \****************************************************/
+/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+
+
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.CreateIsoStandardDto = void 0;
+const class_validator_1 = __webpack_require__(/*! class-validator */ "class-validator");
+class CreateIsoStandardDto {
+    name;
+    description;
+    version;
+    category;
+    requirements;
+}
+exports.CreateIsoStandardDto = CreateIsoStandardDto;
+__decorate([
+    (0, class_validator_1.IsString)(),
+    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", String)
+], CreateIsoStandardDto.prototype, "name", void 0);
+__decorate([
+    (0, class_validator_1.IsString)(),
+    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", String)
+], CreateIsoStandardDto.prototype, "description", void 0);
+__decorate([
+    (0, class_validator_1.IsString)(),
+    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", String)
+], CreateIsoStandardDto.prototype, "version", void 0);
+__decorate([
+    (0, class_validator_1.IsString)(),
+    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", String)
+], CreateIsoStandardDto.prototype, "category", void 0);
+__decorate([
+    (0, class_validator_1.IsArray)(),
+    (0, class_validator_1.IsString)({ each: true }),
+    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", Array)
+], CreateIsoStandardDto.prototype, "requirements", void 0);
+
+
+/***/ }),
+
+/***/ "./libs/dtos/audit/create-question.dto.ts":
+/*!************************************************!*\
+  !*** ./libs/dtos/audit/create-question.dto.ts ***!
+  \************************************************/
+/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+
+
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+var _a, _b;
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.CreateQuestionDto = void 0;
+const class_validator_1 = __webpack_require__(/*! class-validator */ "class-validator");
+const question_schema_1 = __webpack_require__(/*! libs/Schemas/question.schema */ "./libs/Schemas/question.schema.ts");
+const mongoose_1 = __webpack_require__(/*! mongoose */ "mongoose");
+class CreateQuestionDto {
+    number;
+    qst;
+    evaluation;
+    observation;
+    note;
+    articleId;
+}
+exports.CreateQuestionDto = CreateQuestionDto;
+__decorate([
+    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", Number)
+], CreateQuestionDto.prototype, "number", void 0);
+__decorate([
+    (0, class_validator_1.IsNotEmpty)(),
+    (0, class_validator_1.IsString)(),
+    __metadata("design:type", String)
+], CreateQuestionDto.prototype, "qst", void 0);
+__decorate([
+    (0, class_validator_1.IsNotEmpty)(),
+    (0, class_validator_1.IsEnum)(question_schema_1.EvaluationStatus),
+    __metadata("design:type", typeof (_a = typeof question_schema_1.EvaluationStatus !== "undefined" && question_schema_1.EvaluationStatus) === "function" ? _a : Object)
+], CreateQuestionDto.prototype, "evaluation", void 0);
+__decorate([
+    (0, class_validator_1.IsOptional)(),
+    (0, class_validator_1.IsString)(),
+    __metadata("design:type", String)
+], CreateQuestionDto.prototype, "observation", void 0);
+__decorate([
+    (0, class_validator_1.IsOptional)(),
+    __metadata("design:type", Number)
+], CreateQuestionDto.prototype, "note", void 0);
+__decorate([
+    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", typeof (_b = typeof mongoose_1.Types !== "undefined" && mongoose_1.Types.ObjectId) === "function" ? _b : Object)
+], CreateQuestionDto.prototype, "articleId", void 0);
 
 
 /***/ }),

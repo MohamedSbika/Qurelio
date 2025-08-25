@@ -116,246 +116,6 @@ exports.AuthService = AuthService = __decorate([
 
 /***/ }),
 
-/***/ "./apps/auth/src/enums/Role.enum.ts":
-/*!******************************************!*\
-  !*** ./apps/auth/src/enums/Role.enum.ts ***!
-  \******************************************/
-/***/ ((__unused_webpack_module, exports) => {
-
-
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.Role = void 0;
-var Role;
-(function (Role) {
-    Role["Employee"] = "employee";
-    Role["Admin"] = "admin";
-    Role["QualityManager"] = "quality manager";
-    Role["Auditor"] = "auditor";
-    Role["TechManager"] = "tech manager";
-    Role["TopManagement"] = "top management";
-})(Role || (exports.Role = Role = {}));
-
-
-/***/ }),
-
-/***/ "./apps/auth/src/schema/refresh-token.schema.ts":
-/*!******************************************************!*\
-  !*** ./apps/auth/src/schema/refresh-token.schema.ts ***!
-  \******************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-var _a, _b;
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.RefreshTokenSchema = exports.RefreshToken = void 0;
-const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
-const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
-let RefreshToken = class RefreshToken {
-    token;
-    userId;
-    expiryDate;
-};
-exports.RefreshToken = RefreshToken;
-__decorate([
-    (0, mongoose_1.Prop)({ required: true }),
-    __metadata("design:type", String)
-], RefreshToken.prototype, "token", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ type: mongoose_2.Schema.Types.ObjectId, ref: 'Users', required: true }),
-    __metadata("design:type", typeof (_a = typeof mongoose_2.Types !== "undefined" && mongoose_2.Types.ObjectId) === "function" ? _a : Object)
-], RefreshToken.prototype, "userId", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ type: Date, required: true }),
-    __metadata("design:type", typeof (_b = typeof Date !== "undefined" && Date) === "function" ? _b : Object)
-], RefreshToken.prototype, "expiryDate", void 0);
-exports.RefreshToken = RefreshToken = __decorate([
-    (0, mongoose_1.Schema)({ collection: 'refresh_tokens' })
-], RefreshToken);
-exports.RefreshTokenSchema = mongoose_1.SchemaFactory.createForClass(RefreshToken);
-
-
-/***/ }),
-
-/***/ "./apps/auth/src/schema/reset-token.schema.ts":
-/*!****************************************************!*\
-  !*** ./apps/auth/src/schema/reset-token.schema.ts ***!
-  \****************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-var _a, _b;
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.ResetTokenSchema = exports.ResetToken = void 0;
-const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
-const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
-let ResetToken = class ResetToken {
-    token;
-    userId;
-    expiryDate;
-};
-exports.ResetToken = ResetToken;
-__decorate([
-    (0, mongoose_1.Prop)({ required: true }),
-    __metadata("design:type", String)
-], ResetToken.prototype, "token", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ type: mongoose_2.Schema.Types.ObjectId, ref: 'Users', required: true }),
-    __metadata("design:type", typeof (_a = typeof mongoose_2.Types !== "undefined" && mongoose_2.Types.ObjectId) === "function" ? _a : Object)
-], ResetToken.prototype, "userId", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ type: Date, required: true }),
-    __metadata("design:type", typeof (_b = typeof Date !== "undefined" && Date) === "function" ? _b : Object)
-], ResetToken.prototype, "expiryDate", void 0);
-exports.ResetToken = ResetToken = __decorate([
-    (0, mongoose_1.Schema)()
-], ResetToken);
-exports.ResetTokenSchema = mongoose_1.SchemaFactory.createForClass(ResetToken);
-
-
-/***/ }),
-
-/***/ "./apps/auth/src/schema/user.schema.ts":
-/*!*********************************************!*\
-  !*** ./apps/auth/src/schema/user.schema.ts ***!
-  \*********************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.UsersSchema = exports.Users = void 0;
-const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
-const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
-let Users = class Users {
-    email;
-    password;
-    firstName;
-    lastName;
-    refreshTokens;
-    verified;
-    resetTokens;
-    role;
-    isActive;
-};
-exports.Users = Users;
-__decorate([
-    (0, mongoose_1.Prop)({ required: true, default: '' }),
-    __metadata("design:type", String)
-], Users.prototype, "email", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ required: true, default: '' }),
-    __metadata("design:type", String)
-], Users.prototype, "password", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ required: true, default: '' }),
-    __metadata("design:type", String)
-], Users.prototype, "firstName", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ required: true, default: '' }),
-    __metadata("design:type", String)
-], Users.prototype, "lastName", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ type: [{ type: mongoose_2.Schema.Types.ObjectId, ref: 'RefreshToken' }], default: [] }),
-    __metadata("design:type", Array)
-], Users.prototype, "refreshTokens", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ default: false }),
-    __metadata("design:type", Boolean)
-], Users.prototype, "verified", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ type: [{ type: mongoose_2.Schema.Types.ObjectId, ref: 'ResetToken' }], default: [] }),
-    __metadata("design:type", Array)
-], Users.prototype, "resetTokens", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ default: "employee", enum: ["employee", "admin", "quality manager", "auditor", "tech manager", "top management"] }),
-    __metadata("design:type", String)
-], Users.prototype, "role", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ default: false }),
-    __metadata("design:type", Boolean)
-], Users.prototype, "isActive", void 0);
-exports.Users = Users = __decorate([
-    (0, mongoose_1.Schema)()
-], Users);
-exports.UsersSchema = mongoose_1.SchemaFactory.createForClass(Users);
-
-
-/***/ }),
-
-/***/ "./apps/auth/src/users/dtos/createuser.dto.ts":
-/*!****************************************************!*\
-  !*** ./apps/auth/src/users/dtos/createuser.dto.ts ***!
-  \****************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.createUserDto = void 0;
-const class_validator_1 = __webpack_require__(/*! class-validator */ "class-validator");
-class createUserDto {
-    email;
-    password;
-    firstName;
-    lastName;
-}
-exports.createUserDto = createUserDto;
-__decorate([
-    (0, class_validator_1.IsNotEmpty)(),
-    (0, class_validator_1.IsEmail)(),
-    __metadata("design:type", String)
-], createUserDto.prototype, "email", void 0);
-__decorate([
-    (0, class_validator_1.IsNotEmpty)(),
-    (0, class_validator_1.MinLength)(8),
-    __metadata("design:type", String)
-], createUserDto.prototype, "password", void 0);
-__decorate([
-    (0, class_validator_1.IsNotEmpty)(),
-    __metadata("design:type", String)
-], createUserDto.prototype, "firstName", void 0);
-__decorate([
-    (0, class_validator_1.IsNotEmpty)(),
-    __metadata("design:type", String)
-], createUserDto.prototype, "lastName", void 0);
-
-
-/***/ }),
-
 /***/ "./apps/auth/src/users/services/mail.service.ts":
 /*!******************************************************!*\
   !*** ./apps/auth/src/users/services/mail.service.ts ***!
@@ -538,8 +298,8 @@ exports.UsersController = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const microservices_1 = __webpack_require__(/*! @nestjs/microservices */ "@nestjs/microservices");
 const users_service_1 = __webpack_require__(/*! ./users.service */ "./apps/auth/src/users/users.service.ts");
-const Role_enum_1 = __webpack_require__(/*! ../enums/Role.enum */ "./apps/auth/src/enums/Role.enum.ts");
-const createuser_dto_1 = __webpack_require__(/*! ./dtos/createuser.dto */ "./apps/auth/src/users/dtos/createuser.dto.ts");
+const Role_enum_1 = __webpack_require__(/*! ../../../../libs/dtos/auth/enums/Role.enum */ "./libs/dtos/auth/enums/Role.enum.ts");
+const createuser_dto_1 = __webpack_require__(/*! ../../../../libs/dtos/auth/createuser.dto */ "./libs/dtos/auth/createuser.dto.ts");
 let UsersController = class UsersController {
     usersService;
     constructor(usersService) {
@@ -779,9 +539,9 @@ const users_service_1 = __webpack_require__(/*! ./users.service */ "./apps/auth/
 const config_1 = __webpack_require__(/*! @nestjs/config */ "@nestjs/config");
 const jwt_1 = __webpack_require__(/*! @nestjs/jwt */ "@nestjs/jwt");
 const mail_service_1 = __webpack_require__(/*! ./services/mail.service */ "./apps/auth/src/users/services/mail.service.ts");
-const user_schema_1 = __webpack_require__(/*! ../schema/user.schema */ "./apps/auth/src/schema/user.schema.ts");
-const refresh_token_schema_1 = __webpack_require__(/*! ../schema/refresh-token.schema */ "./apps/auth/src/schema/refresh-token.schema.ts");
-const reset_token_schema_1 = __webpack_require__(/*! ../schema/reset-token.schema */ "./apps/auth/src/schema/reset-token.schema.ts");
+const user_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/user.schema */ "./libs/Schemas/user.schema.ts");
+const refresh_token_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/refresh-token.schema */ "./libs/Schemas/refresh-token.schema.ts");
+const reset_token_schema_1 = __webpack_require__(/*! ../../../../libs/Schemas/reset-token.schema */ "./libs/Schemas/reset-token.schema.ts");
 const users_controller_1 = __webpack_require__(/*! ./users.controller */ "./apps/auth/src/users/users.controller.ts");
 const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
 const database_1 = __webpack_require__(/*! database/database */ "./libs/database/src/index.ts");
@@ -845,7 +605,7 @@ const mail_service_1 = __webpack_require__(/*! ./services/mail.service */ "./app
 const nanoid_1 = __webpack_require__(/*! nanoid */ "nanoid");
 const mongoose_1 = __webpack_require__(/*! mongoose */ "mongoose");
 const mongoose_2 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
-const Role_enum_1 = __webpack_require__(/*! ../enums/Role.enum */ "./apps/auth/src/enums/Role.enum.ts");
+const Role_enum_1 = __webpack_require__(/*! ../../../../libs/dtos/auth/enums/Role.enum */ "./libs/dtos/auth/enums/Role.enum.ts");
 let UsersService = class UsersService {
     userModel;
     refreshTokenModel;
@@ -1157,6 +917,176 @@ exports.UsersService = UsersService = __decorate([
 
 /***/ }),
 
+/***/ "./libs/Schemas/refresh-token.schema.ts":
+/*!**********************************************!*\
+  !*** ./libs/Schemas/refresh-token.schema.ts ***!
+  \**********************************************/
+/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+
+
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+var _a, _b;
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.RefreshTokenSchema = exports.RefreshToken = void 0;
+const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
+const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
+let RefreshToken = class RefreshToken {
+    token;
+    userId;
+    expiryDate;
+};
+exports.RefreshToken = RefreshToken;
+__decorate([
+    (0, mongoose_1.Prop)({ required: true }),
+    __metadata("design:type", String)
+], RefreshToken.prototype, "token", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ type: mongoose_2.Schema.Types.ObjectId, ref: 'Users', required: true }),
+    __metadata("design:type", typeof (_a = typeof mongoose_2.Types !== "undefined" && mongoose_2.Types.ObjectId) === "function" ? _a : Object)
+], RefreshToken.prototype, "userId", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ type: Date, required: true }),
+    __metadata("design:type", typeof (_b = typeof Date !== "undefined" && Date) === "function" ? _b : Object)
+], RefreshToken.prototype, "expiryDate", void 0);
+exports.RefreshToken = RefreshToken = __decorate([
+    (0, mongoose_1.Schema)({ collection: 'refresh_tokens' })
+], RefreshToken);
+exports.RefreshTokenSchema = mongoose_1.SchemaFactory.createForClass(RefreshToken);
+
+
+/***/ }),
+
+/***/ "./libs/Schemas/reset-token.schema.ts":
+/*!********************************************!*\
+  !*** ./libs/Schemas/reset-token.schema.ts ***!
+  \********************************************/
+/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+
+
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+var _a, _b;
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.ResetTokenSchema = exports.ResetToken = void 0;
+const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
+const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
+let ResetToken = class ResetToken {
+    token;
+    userId;
+    expiryDate;
+};
+exports.ResetToken = ResetToken;
+__decorate([
+    (0, mongoose_1.Prop)({ required: true }),
+    __metadata("design:type", String)
+], ResetToken.prototype, "token", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ type: mongoose_2.Schema.Types.ObjectId, ref: 'Users', required: true }),
+    __metadata("design:type", typeof (_a = typeof mongoose_2.Types !== "undefined" && mongoose_2.Types.ObjectId) === "function" ? _a : Object)
+], ResetToken.prototype, "userId", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ type: Date, required: true }),
+    __metadata("design:type", typeof (_b = typeof Date !== "undefined" && Date) === "function" ? _b : Object)
+], ResetToken.prototype, "expiryDate", void 0);
+exports.ResetToken = ResetToken = __decorate([
+    (0, mongoose_1.Schema)()
+], ResetToken);
+exports.ResetTokenSchema = mongoose_1.SchemaFactory.createForClass(ResetToken);
+
+
+/***/ }),
+
+/***/ "./libs/Schemas/user.schema.ts":
+/*!*************************************!*\
+  !*** ./libs/Schemas/user.schema.ts ***!
+  \*************************************/
+/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+
+
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.UsersSchema = exports.Users = void 0;
+const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
+const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
+let Users = class Users {
+    email;
+    password;
+    firstName;
+    lastName;
+    refreshTokens;
+    verified;
+    resetTokens;
+    role;
+    isActive;
+};
+exports.Users = Users;
+__decorate([
+    (0, mongoose_1.Prop)({ required: true, default: '' }),
+    __metadata("design:type", String)
+], Users.prototype, "email", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ required: true, default: '' }),
+    __metadata("design:type", String)
+], Users.prototype, "password", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ required: true, default: '' }),
+    __metadata("design:type", String)
+], Users.prototype, "firstName", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ required: true, default: '' }),
+    __metadata("design:type", String)
+], Users.prototype, "lastName", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ type: [{ type: mongoose_2.Schema.Types.ObjectId, ref: 'RefreshToken' }], default: [] }),
+    __metadata("design:type", Array)
+], Users.prototype, "refreshTokens", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: false }),
+    __metadata("design:type", Boolean)
+], Users.prototype, "verified", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ type: [{ type: mongoose_2.Schema.Types.ObjectId, ref: 'ResetToken' }], default: [] }),
+    __metadata("design:type", Array)
+], Users.prototype, "resetTokens", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: "employee", enum: ["employee", "admin", "quality manager", "auditor", "tech manager", "top management"] }),
+    __metadata("design:type", String)
+], Users.prototype, "role", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: false }),
+    __metadata("design:type", Boolean)
+], Users.prototype, "isActive", void 0);
+exports.Users = Users = __decorate([
+    (0, mongoose_1.Schema)()
+], Users);
+exports.UsersSchema = mongoose_1.SchemaFactory.createForClass(Users);
+
+
+/***/ }),
+
 /***/ "./libs/database/src/database.module.ts":
 /*!**********************************************!*\
   !*** ./libs/database/src/database.module.ts ***!
@@ -1227,6 +1157,76 @@ var __exportStar = (this && this.__exportStar) || function(m, exports) {
 };
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 __exportStar(__webpack_require__(/*! ./database.module */ "./libs/database/src/database.module.ts"), exports);
+
+
+/***/ }),
+
+/***/ "./libs/dtos/auth/createuser.dto.ts":
+/*!******************************************!*\
+  !*** ./libs/dtos/auth/createuser.dto.ts ***!
+  \******************************************/
+/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+
+
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.createUserDto = void 0;
+const class_validator_1 = __webpack_require__(/*! class-validator */ "class-validator");
+class createUserDto {
+    email;
+    password;
+    firstName;
+    lastName;
+}
+exports.createUserDto = createUserDto;
+__decorate([
+    (0, class_validator_1.IsNotEmpty)(),
+    (0, class_validator_1.IsEmail)(),
+    __metadata("design:type", String)
+], createUserDto.prototype, "email", void 0);
+__decorate([
+    (0, class_validator_1.IsNotEmpty)(),
+    (0, class_validator_1.MinLength)(8),
+    __metadata("design:type", String)
+], createUserDto.prototype, "password", void 0);
+__decorate([
+    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", String)
+], createUserDto.prototype, "firstName", void 0);
+__decorate([
+    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", String)
+], createUserDto.prototype, "lastName", void 0);
+
+
+/***/ }),
+
+/***/ "./libs/dtos/auth/enums/Role.enum.ts":
+/*!*******************************************!*\
+  !*** ./libs/dtos/auth/enums/Role.enum.ts ***!
+  \*******************************************/
+/***/ ((__unused_webpack_module, exports) => {
+
+
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.Role = void 0;
+var Role;
+(function (Role) {
+    Role["Employee"] = "employee";
+    Role["Admin"] = "admin";
+    Role["QualityManager"] = "quality manager";
+    Role["Auditor"] = "auditor";
+    Role["TechManager"] = "tech manager";
+    Role["TopManagement"] = "top management";
+})(Role || (exports.Role = Role = {}));
 
 
 /***/ }),
@@ -1428,7 +1428,7 @@ async function bootstrap() {
     app.connectMicroservice({
         transport: microservices_1.Transport.RMQ,
         options: {
-            urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@localhost:5672'],
+            urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@rabbitmq:5672'],
             queue: 'auth_queue',
             noAck: false,
             queueOptions: {

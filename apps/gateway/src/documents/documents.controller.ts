@@ -17,7 +17,7 @@ import {
 } from '@nestjs/common';
 import { DocumentsService } from './documents.service';
 import { FileInterceptor } from '@nestjs/platform-express';
-import { AuthGuard } from '../guards/auth.guard';
+import { AuthGuard } from 'libs/shared/guards/auth.guard';
 
 @Controller('documents')
 export class DocumentsController {

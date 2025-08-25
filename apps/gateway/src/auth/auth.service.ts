@@ -1,18 +1,18 @@
 import { Inject, Injectable, NotFoundException } from '@nestjs/common';
-import { createUserDto } from 'apps/auth/src/users/dtos/createuser.dto';
+import { createUserDto } from 'libs/dtos/auth/createuser.dto';
 import { firstValueFrom } from 'rxjs';
 import { ClientProxy } from '@nestjs/microservices';
-import { ResetPasswordDto } from 'apps/auth/src/users/dtos/reset-password.dto';
-import { ForgetPasswordDto } from 'apps/auth/src/users/dtos/forget-password.dto';
-import { ChangePasswordDto } from 'apps/auth/src/users/dtos/changePassword.dto';
-import { RefreshTokenDto } from 'apps/auth/src/users/dtos/refresh-token.dto';
-import { loginUserDto } from 'apps/auth/src/users/dtos/loginuser.dto';
-import { VerifyEmailDto } from 'apps/auth/src/users/dtos/verifyEmail.dto';
-import { Role } from 'apps/auth/src/enums/Role.enum';
-import { Users } from 'apps/auth/src/schema/user.schema';
-import { ActivationDto } from 'apps/auth/src/users/dtos/activation.dto';
+import { ResetPasswordDto } from 'libs/dtos/auth/reset-password.dto';
+import { ForgetPasswordDto } from 'libs/dtos/auth/forget-password.dto';
+import { ChangePasswordDto } from 'libs/dtos/auth/changePassword.dto';
+import { RefreshTokenDto } from 'libs/dtos/auth/refresh-token.dto';
+import { loginUserDto } from 'libs/dtos/auth/loginuser.dto';
+import { VerifyEmailDto } from 'libs/dtos/auth/verifyEmail.dto';
+import { Role } from 'libs/dtos/auth/enums/Role.enum';
+import { Users } from 'libs/Schemas/user.schema';
+import { ActivationDto } from 'libs/dtos/auth/activation.dto';
 import { JwtService } from '@nestjs/jwt';
-import { updateUserDto } from 'apps/auth/src/users/dtos/updateUser.dto';
+import { updateUserDto } from 'libs/dtos/auth/updateUser.dto';
 
 @Injectable()
 export class AuthService {

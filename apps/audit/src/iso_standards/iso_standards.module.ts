@@ -3,7 +3,7 @@ import { IsoStandardsService } from './iso_standards.service';
 import { IsoStandardsController } from './iso_standards.controller';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
-import { IsoStandard, IsoStandardSchema } from './schemas/iso_standard.schema';
+import { IsoStandard, IsoStandardSchema } from '../../../../libs/Schemas/iso_standard.schema';
 import { ClientsModule, Transport } from '@nestjs/microservices';
 import { DatabaseModule } from 'database/database';
 import { MongooseModule } from '@nestjs/mongoose';

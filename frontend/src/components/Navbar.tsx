@@ -112,7 +112,7 @@ const Navbar: React.FC = () => {
                   Sign In
                 </Link>
                 <Link 
-                  to="/signup/employee" 
+                  to="/signup" 
                   className="w-full text-center px-4 py-3 text-base font-bold text-blue-800 bg-white rounded-full hover:bg-blue-100 shadow-md transition-colors duration-200"
                 >
                   Sign Up

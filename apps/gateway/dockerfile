@@ -44,4 +44,4 @@ WORKDIR /app
 
 COPY --from=build /app /app
 
-CMD ["npm", "run", "start:dev gateway"]
+CMD ["npm", "run", "start:dev", "gateway"]

@@ -15,7 +15,7 @@ import { JwtService } from '@nestjs/jwt';
         transport: Transport.RMQ,
         options: {
           urls: [
-            process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@localhost:5672',
+            process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@rabbitmq:5672',
           ],
           queue: 'report_queue', // The queue name must match the microservice
           queueOptions: {

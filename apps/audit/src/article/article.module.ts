@@ -4,8 +4,8 @@ import { ArticleController } from './article.controller';
 import { DatabaseModule } from 'database/database';
 import { ClientsModule, Transport } from '@nestjs/microservices';
 import { TypeOrmModule } from '@nestjs/typeorm';
-import { Chapter, ChapterSchema } from '../chapter/schemas/chapter.schema';
-import { Article, ArticleSchema } from './schemas/article.schema';
+import { Chapter, ChapterSchema } from '../../../../libs/Schemas/chapter.schema';
+import { Article, ArticleSchema } from '../../../../libs/Schemas/article.schema';
 import { MongooseModule } from '@nestjs/mongoose';
 
 @Module({

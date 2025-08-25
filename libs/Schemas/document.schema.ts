@@ -1,5 +1,5 @@
 import { Prop, Schema, SchemaFactory } from '@nestjs/mongoose';
-import { IsoStandard } from 'apps/audit/src/iso_standards/schemas/iso_standard.schema';
+import { IsoStandard } from 'libs/Schemas/iso_standard.schema';
 import { Document, Schema as MongooseSchema } from 'mongoose';
 
 @Schema({ _id: false })

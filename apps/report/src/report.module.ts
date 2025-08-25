@@ -4,7 +4,7 @@ import { ReportService } from './report.service';
 import { ClientsModule, Transport } from '@nestjs/microservices';
 import { DatabaseModule } from 'database/database';
 import { MongooseModule } from '@nestjs/mongoose';
-import { Report, ReportSchema } from './Schemas/report.schema';
+import { Report, ReportSchema } from '../../../libs/Schemas/report.schema';
 import { AzureStorageService } from 'libs/shared/azure-blob.service';
 
 @Module({

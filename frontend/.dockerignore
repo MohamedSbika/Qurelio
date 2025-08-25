@@ -1,0 +1,12 @@
+# Git
+.git
+.gitignore
+
+# Node
+frontend/node_modules
+frontend/npm-debug.log
+frontend/build
+frontend/dist
+
+# Docker
+Dockerfile

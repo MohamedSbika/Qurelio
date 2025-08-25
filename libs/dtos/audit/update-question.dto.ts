@@ -1,7 +1,7 @@
 import { PartialType } from '@nestjs/mapped-types';
 import { CreateQuestionDto } from './create-question.dto';
 import { IsOptional } from 'class-validator';
-import { EvaluationStatus } from '../schemas/question.schema';
+import { EvaluationStatus } from 'libs/Schemas/question.schema';
 
 export class UpdateQuestionDto {
   @IsOptional()

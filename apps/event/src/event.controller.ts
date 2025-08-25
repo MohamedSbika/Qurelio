@@ -1,7 +1,7 @@
 import { Controller, UsePipes, ValidationPipe } from '@nestjs/common';
 import { MessagePattern, Payload } from '@nestjs/microservices';
 import { EventService } from './event.service';
-import { CreateEventDto } from './dtos/create-event.dto';
+import { CreateEventDto } from '../../../libs/dtos/event/create-event.dto';
 
 @Controller()
 export class EventController {

@@ -1,0 +1,47 @@
+# Ignore the .dockerignore file itself and compose files
+.dockerignore
+docker-compose.yml
+docker-compose.*.yml
+
+# Ignore git repository files
+.git
+.gitattributes
+.gitignore
+
+# Ignore node_modules folders everywhere. This is the most important one!
+**/node_modules
+node_modules
+
+# Ignore build output directories
+**/dist
+
+**/build
+dist
+build
+
+# Ignore IDE and editor specific files
+.vscode
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Ignore log files, npm debug files, and local env files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Ignore Python cache and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+.venv
+venv
+env

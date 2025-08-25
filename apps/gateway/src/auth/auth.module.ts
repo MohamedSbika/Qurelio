@@ -4,10 +4,10 @@ import { ClientsModule, Transport } from '@nestjs/microservices';
 import { DatabaseModule } from 'database/database';
 import { JwtModule, JwtService } from '@nestjs/jwt';
 import { ConfigModule, ConfigService } from '@nestjs/config';
-import { MailService } from 'apps/auth/src/users/services/mail.service';
 import { AuthController } from './auth.controller';
 import { AuthGuard } from '../guards/auth.guard';
 import { RoleGuard } from '../guards/roles.guard';
+import { MailService } from 'libs/shared/services/mail.service';
 
 @Module({
   imports: [
@@ -34,7 +34,7 @@ import { RoleGuard } from '../guards/roles.guard';
         name: 'AUTH_CLIENT',
         transport: Transport.RMQ,
         options: { 
-          urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@localhost:5672'],
+          urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@rabbitmq:5672'],
           queue: 'auth_queue',
           queueOptions: {
             durable: true

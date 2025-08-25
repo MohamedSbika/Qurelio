@@ -1,7 +1,7 @@
 import { Controller, Get } from '@nestjs/common';
 import { CommentsService } from './comments.service';
-import { CreateCommentDto } from './dto/create-comment.dto';
-import { UpdateCommentDto } from './dto/update-comment.dto';
+import { CreateCommentDto } from '../../../../libs/dtos/audit/create-comment.dto';
+import { UpdateCommentDto } from '../../../../libs/dtos/audit/update-comment.dto';
 import { MessagePattern, Payload } from '@nestjs/microservices';
 
 @Controller()

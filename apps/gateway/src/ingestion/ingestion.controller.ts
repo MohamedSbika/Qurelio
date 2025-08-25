@@ -4,9 +4,9 @@ import {
   HttpException, HttpStatus, Query 
 } from '@nestjs/common';
 import { IngestionService } from './ingestion.service';
-import { UploadFilesDto } from 'apps/ingestion/src/dtos/upload-files.dto';
-import { IngestDocumentDto } from 'apps/ingestion/src/dtos/ingest-document.dto';
-import { IngestFilesDto as IngestFilesFromAzureDto } from 'apps/ingestion/src/dtos/ingest-files.dto';
+import { UploadFilesDto } from 'libs/dtos/ingestion/upload-files.dto';
+import { IngestDocumentDto } from 'libs/dtos/ingestion/ingest-document.dto';
+import { IngestFilesDto as IngestFilesFromAzureDto } from 'libs/dtos/ingestion/ingest-files.dto';
 import { FilesInterceptor } from '@nestjs/platform-express';
 import { Express } from 'express';
 

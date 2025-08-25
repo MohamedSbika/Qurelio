@@ -159,8 +159,9 @@ services:
   frontend:
     container_name: qms-frontend
     build:
-      context: frontend/Dockerfile
-      dockerfile: Dockerfile
+      context: .
+      # Corrected to use the lowercase filename
+      dockerfile: frontend/dockerfile
     ports:
       - "5173:80"
     env_file: .env

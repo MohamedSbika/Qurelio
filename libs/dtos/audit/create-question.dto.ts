@@ -1,5 +1,5 @@
 import { IsEnum, IsNotEmpty, IsOptional, IsString } from "class-validator";
-import { EvaluationStatus } from "../schemas/question.schema";
+import { EvaluationStatus } from "libs/Schemas/question.schema";
 import { Types } from "mongoose";
 
 export class CreateQuestionDto {

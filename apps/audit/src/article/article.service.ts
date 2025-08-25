@@ -9,10 +9,10 @@ import {
 } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
 import { Model, Types } from 'mongoose';
-import { Article, ArticleDocument } from './schemas/article.schema';
-import { Chapter, ChapterDocument } from '../chapter/schemas/chapter.schema';
-import { CreateArticleDto } from './dto/create-article.dto';
-import { UpdateArticleDto } from './dto/update-article.dto';
+import { Article, ArticleDocument } from '../../../../libs/Schemas/article.schema';
+import { Chapter, ChapterDocument } from '../../../../libs/Schemas/chapter.schema';
+import { CreateArticleDto } from '../../../../libs/dtos/audit/create-article.dto';
+import { UpdateArticleDto } from '../../../../libs/dtos/audit/update-article.dto';
 
 @Injectable()
 export class ArticleService {

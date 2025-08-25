@@ -1,13 +1,13 @@
 import { BadRequestException, Injectable, NotFoundException, InternalServerErrorException } from '@nestjs/common';
-import { CreateQuestionDto } from './dto/create-question.dto';
-import { UpdateQuestionDto } from './dto/update-question.dto';
+import { CreateQuestionDto } from 'libs/dtos/audit/create-question.dto';
+import { UpdateQuestionDto } from 'libs/dtos/audit/update-question.dto';
 import { InjectModel } from '@nestjs/mongoose';
-import { EvaluationStatus, Question } from './schemas/question.schema';
+import { EvaluationStatus, Question } from '../../../../libs/Schemas/question.schema';
 import { isValidObjectId, Model, Types } from 'mongoose';
-import { Article } from '../article/schemas/article.schema';
+import { Article } from '../../../../libs/Schemas/article.schema';
 import { ConfigService } from '@nestjs/config';
-import { Chapter } from '../chapter/schemas/chapter.schema';
-import { IsoStandard } from '../iso_standards/schemas/iso_standard.schema';
+import { Chapter } from '../../../../libs/Schemas/chapter.schema';
+import { IsoStandard } from '../../../../libs/Schemas/iso_standard.schema';
 import { AzureStorageService } from 'libs/shared/azure-blob.service';
 
 @Injectable()

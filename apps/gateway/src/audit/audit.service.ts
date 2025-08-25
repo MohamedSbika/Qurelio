@@ -1,18 +1,18 @@
 import { Inject, Injectable } from '@nestjs/common';
 import { ClientProxy } from '@nestjs/microservices';
-import { CreateChapterDto } from 'apps/audit/src/chapter/dto/create-chapter.dto';
-import { UpdateChapterDto } from 'apps/audit/src/chapter/dto/update-chapter.dto';
-import { Chapter } from 'apps/audit/src/chapter/schemas/chapter.schema';
-import { CreateIsoStandardDto } from 'apps/audit/src/iso_standards/dto/create-iso_standard.dto';
-import { UpdateIsoStandardDto } from 'apps/audit/src/iso_standards/dto/update-iso_standard.dto';
-import { IsoStandard } from 'apps/audit/src/iso_standards/schemas/iso_standard.schema';
+import { CreateChapterDto } from 'libs/dtos/audit/create-chapter.dto';
+import { UpdateChapterDto } from 'libs/dtos/audit/update-chapter.dto';
+import { Chapter } from 'libs/Schemas/chapter.schema';
+import { CreateIsoStandardDto } from 'libs/dtos/audit/create-iso_standard.dto';
+import { UpdateIsoStandardDto } from 'libs/dtos/audit/update-iso_standard.dto';
+import { IsoStandard } from 'libs/Schemas/iso_standard.schema';
 import { firstValueFrom } from 'rxjs';
-import { CreateArticleDto } from 'apps/audit/src/article/dto/create-article.dto';                                                               
-import { UpdateArticleDto } from 'apps/audit/src/article/dto/update-article.dto';
-import { Article } from 'apps/audit/src/article/schemas/article.schema';
-import { CreateQuestionDto } from 'apps/audit/src/questions/dto/create-question.dto';
-import { Question } from 'apps/audit/src/questions/schemas/question.schema';
-import { UpdateQuestionDto } from 'apps/audit/src/questions/dto/update-question.dto';
+import { CreateArticleDto } from 'libs/dtos/audit/create-article.dto';                                                               
+import { UpdateArticleDto } from 'libs/dtos/audit/update-article.dto';
+import { Article } from 'libs/Schemas/article.schema';
+import { CreateQuestionDto } from 'libs/dtos/audit/create-question.dto';
+import { Question } from 'libs/Schemas/question.schema';
+import { UpdateQuestionDto } from 'libs/dtos/audit/update-question.dto';
 
 
 @Injectable()

@@ -2,9 +2,9 @@
 import { Controller } from '@nestjs/common';
 import { MessagePattern, Payload } from '@nestjs/microservices';
 import { ChapterService } from './chapter.service';
-import { UpdateChapterDto } from './dto/update-chapter.dto';
-import { CreateChapterDto } from './dto/create-chapter.dto';
-import { Chapter } from './schemas/chapter.schema';
+import { UpdateChapterDto } from '../../../../libs/dtos/audit/update-chapter.dto';
+import { CreateChapterDto } from '../../../../libs/dtos/audit/create-chapter.dto';
+import { Chapter } from '../../../../libs/Schemas/chapter.schema';
 
 @Controller()
 export class ChaptersController {

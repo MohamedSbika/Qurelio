@@ -31,7 +31,7 @@ import { ConfigModule, ConfigService } from '@nestjs/config';
             name: 'EVENT_CLIENT',
             transport: Transport.RMQ,
             options: { 
-              urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@localhost:5672'],
+              urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@rabbitmq:5672'],
               queue: 'event_queue',
               queueOptions: {
                 noAck: false,

@@ -103,7 +103,7 @@ const event_controller_1 = __webpack_require__(/*! ./event.controller */ "./apps
 const event_service_1 = __webpack_require__(/*! ./event.service */ "./apps/event/src/event.service.ts");
 const database_1 = __webpack_require__(/*! database/database */ "./libs/database/src/index.ts");
 const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
-const event_schema_1 = __webpack_require__(/*! ./schemas/event.schema */ "./apps/event/src/schemas/event.schema.ts");
+const event_schema_1 = __webpack_require__(/*! ../../../libs/Schemas/event.schema */ "./libs/Schemas/event.schema.ts");
 let EventModule = class EventModule {
 };
 exports.EventModule = EventModule;
@@ -146,7 +146,7 @@ exports.EventService = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
 const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
-const event_schema_1 = __webpack_require__(/*! ./schemas/event.schema */ "./apps/event/src/schemas/event.schema.ts");
+const event_schema_1 = __webpack_require__(/*! ../../../libs/Schemas/event.schema */ "./libs/Schemas/event.schema.ts");
 let EventService = class EventService {
     eventModel;
     constructor(eventModel) {
@@ -178,10 +178,10 @@ exports.EventService = EventService = __decorate([
 
 /***/ }),
 
-/***/ "./apps/event/src/schemas/event.schema.ts":
-/*!************************************************!*\
-  !*** ./apps/event/src/schemas/event.schema.ts ***!
-  \************************************************/
+/***/ "./libs/Schemas/event.schema.ts":
+/*!**************************************!*\
+  !*** ./libs/Schemas/event.schema.ts ***!
+  \**************************************/
 /***/ (function(__unused_webpack_module, exports, __webpack_require__) {
 
 
@@ -428,7 +428,8 @@ const dotenv = __webpack_require__(/*! dotenv */ "dotenv");
 const event_module_1 = __webpack_require__(/*! ./event.module */ "./apps/event/src/event.module.ts");
 dotenv.config();
 async function bootstrap() {
-    const app = await core_1.NestFactory.createMicroservice(event_module_1.EventModule, {
+    const app = await core_1.NestFactory.create(event_module_1.EventModule);
+    app.connectMicroservice({
         transport: microservices_1.Transport.RMQ,
         options: {
             urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@localhost:5672'],
@@ -450,7 +451,9 @@ async function bootstrap() {
         forbidNonWhitelisted: true,
     }));
     console.log(process.env.MONGO_URI);
-    await app.listen();
+    await app.startAllMicroservices();
+    const port = process.env.EVENT_PORT || 3006;
+    await app.listen(port);
     console.log('Event microservice is listening on RabbitMQ');
     const logger = new common_1.Logger('Bootstrap');
     logger.log('Connecting to RabbitMQ...');

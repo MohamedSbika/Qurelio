@@ -16,20 +16,20 @@ import {
   Delete,
 } from '@nestjs/common';
 import { AuthService } from './auth.service';
-import { createUserDto } from 'apps/auth/src/users/dtos/createuser.dto';
-import { VerifyEmailDto } from 'apps/auth/src/users/dtos/verifyEmail.dto';
-import { loginUserDto } from 'apps/auth/src/users/dtos/loginuser.dto';
-import { RefreshTokenDto } from 'apps/auth/src/users/dtos/refresh-token.dto';
-import { ForgetPasswordDto } from 'apps/auth/src/users/dtos/forget-password.dto';
-import { ResetPasswordDto } from 'apps/auth/src/users/dtos/reset-password.dto';
-import { ChangePasswordDto } from 'apps/auth/src/users/dtos/changePassword.dto';
-import { ActivationDto } from 'apps/auth/src/users/dtos/activation.dto';
+import { createUserDto } from 'libs/dtos/auth/createuser.dto';
+import { VerifyEmailDto } from 'libs/dtos/auth/verifyEmail.dto';
+import { loginUserDto } from 'libs/dtos/auth/loginuser.dto';
+import { RefreshTokenDto } from 'libs/dtos/auth/refresh-token.dto';
+import { ForgetPasswordDto } from 'libs/dtos/auth/forget-password.dto';
+import { ResetPasswordDto } from 'libs/dtos/auth/reset-password.dto';
+import { ChangePasswordDto } from 'libs/dtos/auth/changePassword.dto';
+import { ActivationDto } from 'libs/dtos/auth/activation.dto';
 import { ApiBearerAuth, ApiOperation, ApiResponse } from '@nestjs/swagger';
-import { Role } from 'apps/auth/src/enums/Role.enum';
-import { Roles } from 'apps/auth/src/roles.decorator';
-import { AuthGuard } from '../guards/auth.guard';
-import { RoleGuard } from '../guards/roles.guard';
-import { updateUserDto } from 'apps/auth/src/users/dtos/updateUser.dto';
+import { Role } from 'libs/dtos/auth/enums/Role.enum';
+import { updateUserDto } from 'libs/dtos/auth/updateUser.dto';
+import { Roles } from 'libs/shared/roles.decorator';
+import { AuthGuard } from 'libs/shared/guards/auth.guard';
+import { RoleGuard } from 'libs/shared/guards/roles.guard';
 
 @Controller('users')
 export class AuthController {

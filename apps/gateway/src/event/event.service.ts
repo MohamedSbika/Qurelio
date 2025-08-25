@@ -1,6 +1,6 @@
 import { Inject, Injectable } from '@nestjs/common';
 import { ClientProxy } from '@nestjs/microservices';
-import { CreateEventDto } from 'apps/event/src/dtos/create-event.dto';
+import { CreateEventDto } from 'libs/dtos/event/create-event.dto';
 import { first, firstValueFrom } from 'rxjs';
 
 @Injectable()

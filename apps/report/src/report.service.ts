@@ -1,7 +1,7 @@
 import { Injectable, Logger, NotFoundException } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
 import { Model } from 'mongoose';
-import { Report, ReportType } from './Schemas/report.schema';
+import { Report, ReportType } from '../../../libs/Schemas/report.schema';
 import { AzureStorageService } from 'libs/shared/azure-blob.service'; // Adjust path
 import * as puppeteer from 'puppeteer';
 import { ChartJSNodeCanvas } from 'chartjs-node-canvas';

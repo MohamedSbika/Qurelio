@@ -1,8 +1,8 @@
 import { Controller } from '@nestjs/common';
 import { Ctx, MessagePattern, Payload, RmqContext } from '@nestjs/microservices';
 import { QuestionsService } from './questions.service';
-import { CreateQuestionDto } from './dto/create-question.dto';
-import { UpdateQuestionDto } from './dto/update-question.dto';
+import { CreateQuestionDto } from '../../../../libs/dtos/audit/create-question.dto';
+import { UpdateQuestionDto } from '../../../../libs/dtos/audit/update-question.dto';
 
 @Controller()
 export class QuestionsController {

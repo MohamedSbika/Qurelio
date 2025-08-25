@@ -1,7 +1,7 @@
 import { Controller } from '@nestjs/common';
 import { MessagePattern, Payload } from '@nestjs/microservices';
 import { ReportService } from './report.service';
-import { ReportType } from './Schemas/report.schema';
+import { ReportType } from '../../../libs/Schemas/report.schema';
 
 @Controller()
 export class ReportController {

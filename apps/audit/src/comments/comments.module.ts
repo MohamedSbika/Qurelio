@@ -1,7 +1,7 @@
 import { Module } from '@nestjs/common';
 import { CommentsService } from './comments.service';
 import { CommentsController } from './comments.controller';
-import { Comment, CommentSchema } from './shemas/comment.schema';
+import { Comment, CommentSchema } from '../../../../libs/Schemas/comment.schema';
 import { DatabaseModule } from 'database/database';
 import { ClientsModule, Transport } from '@nestjs/microservices';
 import { MongooseModule } from '@nestjs/mongoose';

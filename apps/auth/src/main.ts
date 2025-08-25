@@ -16,7 +16,7 @@ async function bootstrap() {
   app.connectMicroservice<MicroserviceOptions>({
     transport: Transport.RMQ,
     options: {
-      urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@localhost:5672'],
+      urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@rabbitmq:5672'],
       queue: 'auth_queue',
       noAck: false,
       queueOptions: {

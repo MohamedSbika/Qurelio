@@ -1,20 +1,20 @@
 import { BadRequestException, Injectable, InternalServerErrorException, NotFoundException, OnModuleInit, UnauthorizedException } from '@nestjs/common';
 import { ObjectId } from 'mongodb';
-import { createUserDto } from './dtos/createuser.dto';
+import { createUserDto } from '../../../../libs/dtos/auth/createuser.dto';
 import * as bcrypt from 'bcrypt';
-import { loginUserDto } from './dtos/loginuser.dto';
+import { loginUserDto } from '../../../../libs/dtos/auth/loginuser.dto';
 import { ConfigService } from '@nestjs/config';
 import * as jwt from 'jsonwebtoken';
 import { v4 as uuidv4 } from 'uuid';
 import { MailService } from './services/mail.service';
 import { nanoid } from 'nanoid';
-import { Users } from '../schema/user.schema';
-import { RefreshToken } from '../schema/refresh-token.schema';
-import { ResetToken } from '../schema/reset-token.schema';
+import { Users } from '../../../../libs/Schemas/user.schema';
+import { RefreshToken } from '../../../../libs/Schemas/refresh-token.schema';
+import { ResetToken } from '../../../../libs/Schemas/reset-token.schema';
 import { isValidObjectId, Model as MongooseModel, Types } from 'mongoose';
 import { InjectModel } from '@nestjs/mongoose';
-import { Role } from '../enums/Role.enum';
-import { updateUserDto } from './dtos/updateUser.dto';
+import { Role } from '../../../../libs/dtos/auth/enums/Role.enum';
+import { updateUserDto } from '../../../../libs/dtos/auth/updateUser.dto';
 
 @Injectable()
 export class UsersService implements OnModuleInit {

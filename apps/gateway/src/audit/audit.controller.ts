@@ -1,23 +1,23 @@
 // src/api-gateway/audit.controller.ts
 import { Controller, Get, Post, Body, Param, Delete, Put, Patch, UseGuards, ValidationPipe, UsePipes, HttpStatus, BadRequestException } from '@nestjs/common';
 import { ClientProxyFactory, Transport } from '@nestjs/microservices';
-import { CreateIsoStandardDto } from 'apps/audit/src/iso_standards/dto/create-iso_standard.dto';
+import { CreateIsoStandardDto } from 'libs/dtos/audit/create-iso_standard.dto';
 import { AuditService } from './audit.service';
-import { IsoStandard } from 'apps/audit/src/iso_standards/schemas/iso_standard.schema';
-import { UpdateIsoStandardDto } from 'apps/audit/src/iso_standards/dto/update-iso_standard.dto';
-import { CreateChapterDto } from 'apps/audit/src/chapter/dto/create-chapter.dto';
-import { Chapter } from 'apps/audit/src/chapter/schemas/chapter.schema';
-import { UpdateChapterDto } from 'apps/audit/src/chapter/dto/update-chapter.dto';
-import { Article } from 'apps/audit/src/article/schemas/article.schema';
-import { CreateArticleDto } from 'apps/audit/src/article/dto/create-article.dto';
-import { UpdateArticleDto } from 'apps/audit/src/article/dto/update-article.dto';
+import { IsoStandard } from 'libs/Schemas/iso_standard.schema';
+import { UpdateIsoStandardDto } from 'libs/dtos/audit/update-iso_standard.dto';
+import { CreateChapterDto } from 'libs/dtos/audit/create-chapter.dto';
+import { Chapter } from 'libs/Schemas/chapter.schema';
+import { UpdateChapterDto } from 'libs/dtos/audit/update-chapter.dto';
+import { Article } from 'libs/Schemas/article.schema';
+import { CreateArticleDto } from 'libs/dtos/audit/create-article.dto';
+import { UpdateArticleDto } from 'libs/dtos/audit/update-article.dto';
 import { isValidObjectId } from 'mongoose';
-import { CreateQuestionDto } from 'apps/audit/src/questions/dto/create-question.dto';
-import { Question } from 'apps/audit/src/questions/schemas/question.schema';
-import { UpdateQuestionDto } from 'apps/audit/src/questions/dto/update-question.dto';
+import { CreateQuestionDto } from 'libs/dtos/audit/create-question.dto';
+import { Question } from 'libs/Schemas/question.schema';
+import { UpdateQuestionDto } from 'libs/dtos/audit/update-question.dto';
 import { ObjectId } from 'typeorm';
-import { CreateCommentDto } from 'apps/audit/src/comments/dto/create-comment.dto';
-import { UpdateCommentDto } from 'apps/audit/src/comments/dto/update-comment.dto';
+import { CreateCommentDto } from 'libs/dtos/audit/create-comment.dto';
+import { UpdateCommentDto } from 'libs/dtos/audit/update-comment.dto';
 
 @Controller('iso-standards')
 export class AuditController {

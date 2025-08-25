@@ -3,10 +3,10 @@ import { MongooseModule } from '@nestjs/mongoose';
 import { ClientsModule, Transport } from '@nestjs/microservices';
 import { AzureStorageService } from 'libs/shared/azure-blob.service'; // Shared service from report microservice
 import { DatabaseModule } from 'database/database'; // Shared database module
-import { FileSchema } from './Schemas/document.schema';
+import { FileSchema } from '../../../libs/Schemas/document.schema';
 import { FileController } from './documents.controller';
 import { FileService } from './documents.service';
-import { Users, UsersSchema } from 'apps/auth/src/schema/user.schema';
+import { Users, UsersSchema } from 'libs/Schemas/user.schema';
 
 @Module({
   imports: [

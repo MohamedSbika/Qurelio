@@ -1,9 +1,9 @@
 import { Injectable } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
 import { Model } from 'mongoose';
-import { CreateCommentDto } from './dto/create-comment.dto';
-import { UpdateCommentDto } from './dto/update-comment.dto';
-import { Comment, CommentDocument } from './shemas/comment.schema';
+import { CreateCommentDto } from '../../../../libs/dtos/audit/create-comment.dto';
+import { UpdateCommentDto } from '../../../../libs/dtos/audit/update-comment.dto';
+import { Comment, CommentDocument } from '../../../../libs/Schemas/comment.schema';
 
 @Injectable()
 export class CommentsService {

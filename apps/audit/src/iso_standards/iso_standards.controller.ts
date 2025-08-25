@@ -1,9 +1,9 @@
 import { Controller } from '@nestjs/common';
 import { Ctx, MessagePattern, Payload, RmqContext } from '@nestjs/microservices';
 import { IsoStandardsService } from './iso_standards.service';
-import { CreateIsoStandardDto } from './dto/create-iso_standard.dto';
-import { UpdateIsoStandardDto } from './dto/update-iso_standard.dto';
-import { IsoStandard } from './schemas/iso_standard.schema';
+import { CreateIsoStandardDto } from '../../../../libs/dtos/audit/create-iso_standard.dto';
+import { UpdateIsoStandardDto } from '../../../../libs/dtos/audit/update-iso_standard.dto';
+import { IsoStandard } from '../../../../libs/Schemas/iso_standard.schema';
 import { ApiOperation, ApiResponse } from '@nestjs/swagger';
 
 @Controller()

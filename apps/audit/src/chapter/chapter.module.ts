@@ -5,10 +5,10 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 
 import { ClientsModule, Transport } from '@nestjs/microservices';
 import { DatabaseModule } from 'database/database';
-import { Chapter, ChapterSchema } from './schemas/chapter.schema';
+import { Chapter, ChapterSchema } from '../../../../libs/Schemas/chapter.schema';
 import { ChaptersController } from './chapter.controller';
 import { ChapterService } from './chapter.service';
-import { IsoStandard, IsoStandardSchema } from '../iso_standards/schemas/iso_standard.schema';
+import { IsoStandard, IsoStandardSchema } from '../../../../libs/Schemas/iso_standard.schema';
 import { MongooseModule } from '@nestjs/mongoose';
 
 

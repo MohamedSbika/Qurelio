@@ -2,68 +2,6 @@
 /******/ 	"use strict";
 /******/ 	var __webpack_modules__ = ({
 
-/***/ "./apps/report/src/Schemas/report.schema.ts":
-/*!**************************************************!*\
-  !*** ./apps/report/src/Schemas/report.schema.ts ***!
-  \**************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.ReportSchema = exports.Report = exports.ReportType = void 0;
-const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
-const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
-var ReportType;
-(function (ReportType) {
-    ReportType["COMPLIANCE_CHECKLIST"] = "ComplianceChecklist";
-    ReportType["NON_CONFORMITY"] = "NonConformity";
-    ReportType["OTHERS"] = "Others";
-})(ReportType || (exports.ReportType = ReportType = {}));
-let Report = class Report extends mongoose_2.Document {
-    name;
-    type;
-    standardName;
-    downloadUrl;
-    blobName;
-};
-exports.Report = Report;
-__decorate([
-    (0, mongoose_1.Prop)({ required: true }),
-    __metadata("design:type", String)
-], Report.prototype, "name", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ required: true, enum: ReportType }),
-    __metadata("design:type", String)
-], Report.prototype, "type", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ required: true }),
-    __metadata("design:type", String)
-], Report.prototype, "standardName", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ required: true }),
-    __metadata("design:type", String)
-], Report.prototype, "downloadUrl", void 0);
-__decorate([
-    (0, mongoose_1.Prop)({ required: true }),
-    __metadata("design:type", String)
-], Report.prototype, "blobName", void 0);
-exports.Report = Report = __decorate([
-    (0, mongoose_1.Schema)({ timestamps: true })
-], Report);
-exports.ReportSchema = mongoose_1.SchemaFactory.createForClass(Report);
-
-
-/***/ }),
-
 /***/ "./apps/report/src/report.controller.ts":
 /*!**********************************************!*\
   !*** ./apps/report/src/report.controller.ts ***!
@@ -89,7 +27,7 @@ exports.ReportController = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const microservices_1 = __webpack_require__(/*! @nestjs/microservices */ "@nestjs/microservices");
 const report_service_1 = __webpack_require__(/*! ./report.service */ "./apps/report/src/report.service.ts");
-const report_schema_1 = __webpack_require__(/*! ./Schemas/report.schema */ "./apps/report/src/Schemas/report.schema.ts");
+const report_schema_1 = __webpack_require__(/*! ../../../libs/Schemas/report.schema */ "./libs/Schemas/report.schema.ts");
 let ReportController = class ReportController {
     reportService;
     constructor(reportService) {
@@ -185,7 +123,7 @@ const report_service_1 = __webpack_require__(/*! ./report.service */ "./apps/rep
 const microservices_1 = __webpack_require__(/*! @nestjs/microservices */ "@nestjs/microservices");
 const database_1 = __webpack_require__(/*! database/database */ "./libs/database/src/index.ts");
 const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
-const report_schema_1 = __webpack_require__(/*! ./Schemas/report.schema */ "./apps/report/src/Schemas/report.schema.ts");
+const report_schema_1 = __webpack_require__(/*! ../../../libs/Schemas/report.schema */ "./libs/Schemas/report.schema.ts");
 const azure_blob_service_1 = __webpack_require__(/*! libs/shared/azure-blob.service */ "./libs/shared/azure-blob.service.ts");
 let ReportModule = class ReportModule {
 };
@@ -243,7 +181,7 @@ exports.ReportService = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
 const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
-const report_schema_1 = __webpack_require__(/*! ./Schemas/report.schema */ "./apps/report/src/Schemas/report.schema.ts");
+const report_schema_1 = __webpack_require__(/*! ../../../libs/Schemas/report.schema */ "./libs/Schemas/report.schema.ts");
 const azure_blob_service_1 = __webpack_require__(/*! libs/shared/azure-blob.service */ "./libs/shared/azure-blob.service.ts");
 const puppeteer = __webpack_require__(/*! puppeteer */ "puppeteer");
 const chartjs_node_canvas_1 = __webpack_require__(/*! chartjs-node-canvas */ "chartjs-node-canvas");
@@ -455,6 +393,68 @@ exports.ReportService = ReportService = ReportService_1 = __decorate([
     __param(0, (0, mongoose_1.InjectModel)(report_schema_1.Report.name)),
     __metadata("design:paramtypes", [typeof (_a = typeof mongoose_2.Model !== "undefined" && mongoose_2.Model) === "function" ? _a : Object, typeof (_b = typeof azure_blob_service_1.AzureStorageService !== "undefined" && azure_blob_service_1.AzureStorageService) === "function" ? _b : Object])
 ], ReportService);
+
+
+/***/ }),
+
+/***/ "./libs/Schemas/report.schema.ts":
+/*!***************************************!*\
+  !*** ./libs/Schemas/report.schema.ts ***!
+  \***************************************/
+/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+
+
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.ReportSchema = exports.Report = exports.ReportType = void 0;
+const mongoose_1 = __webpack_require__(/*! @nestjs/mongoose */ "@nestjs/mongoose");
+const mongoose_2 = __webpack_require__(/*! mongoose */ "mongoose");
+var ReportType;
+(function (ReportType) {
+    ReportType["COMPLIANCE_CHECKLIST"] = "ComplianceChecklist";
+    ReportType["NON_CONFORMITY"] = "NonConformity";
+    ReportType["OTHERS"] = "Others";
+})(ReportType || (exports.ReportType = ReportType = {}));
+let Report = class Report extends mongoose_2.Document {
+    name;
+    type;
+    standardName;
+    downloadUrl;
+    blobName;
+};
+exports.Report = Report;
+__decorate([
+    (0, mongoose_1.Prop)({ required: true }),
+    __metadata("design:type", String)
+], Report.prototype, "name", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ required: true, enum: ReportType }),
+    __metadata("design:type", String)
+], Report.prototype, "type", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ required: true }),
+    __metadata("design:type", String)
+], Report.prototype, "standardName", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ required: true }),
+    __metadata("design:type", String)
+], Report.prototype, "downloadUrl", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ required: true }),
+    __metadata("design:type", String)
+], Report.prototype, "blobName", void 0);
+exports.Report = Report = __decorate([
+    (0, mongoose_1.Schema)({ timestamps: true })
+], Report);
+exports.ReportSchema = mongoose_1.SchemaFactory.createForClass(Report);
 
 
 /***/ }),
@@ -797,10 +797,13 @@ const report_module_1 = __webpack_require__(/*! ./report.module */ "./apps/repor
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const microservices_1 = __webpack_require__(/*! @nestjs/microservices */ "@nestjs/microservices");
 async function bootstrap() {
-    const app = await core_1.NestFactory.createMicroservice(report_module_1.ReportModule, {
+    const app = await core_1.NestFactory.create(report_module_1.ReportModule);
+    app.connectMicroservice({
         transport: microservices_1.Transport.RMQ,
         options: {
-            urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@localhost:5672'],
+            urls: [
+                process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@localhost:5672',
+            ],
             queue: 'report_queue',
             noAck: true,
             queueOptions: {
@@ -819,7 +822,9 @@ async function bootstrap() {
         forbidNonWhitelisted: true,
     }));
     console.log(process.env.MONGO_URI);
-    await app.listen();
+    await app.startAllMicroservices();
+    const port = 3009;
+    await app.listen(port);
     console.log('Report microservice is listening on RabbitMQ');
     const logger = new common_1.Logger('Bootstrap');
     logger.log('Connecting to RabbitMQ...');

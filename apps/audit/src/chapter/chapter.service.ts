@@ -8,10 +8,10 @@ import {
 } from '@nestjs/common';
 import { InjectModel } from '@nestjs/mongoose';
 import { isValidObjectId, Model, Types } from 'mongoose';
-import { Chapter, ChapterDocument } from './schemas/chapter.schema';
-import { CreateChapterDto } from './dto/create-chapter.dto';
-import { UpdateChapterDto } from './dto/update-chapter.dto';
-import { IsoStandard, IsoStandardDocument } from '../iso_standards/schemas/iso_standard.schema';
+import { Chapter, ChapterDocument } from '../../../../libs/Schemas/chapter.schema';
+import { CreateChapterDto } from '../../../../libs/dtos/audit/create-chapter.dto';
+import { UpdateChapterDto } from '../../../../libs/dtos/audit/update-chapter.dto';
+import { IsoStandard, IsoStandardDocument } from '../../../../libs/Schemas/iso_standard.schema';
 
 @Injectable()
 export class ChapterService {

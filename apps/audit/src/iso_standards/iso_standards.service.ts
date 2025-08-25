@@ -1,8 +1,8 @@
 import { BadRequestException, Injectable, NotFoundException } from '@nestjs/common';
-import { CreateIsoStandardDto } from './dto/create-iso_standard.dto';
-import { UpdateIsoStandardDto } from './dto/update-iso_standard.dto';
+import { CreateIsoStandardDto } from '../../../../libs/dtos/audit/create-iso_standard.dto';
+import { UpdateIsoStandardDto } from '../../../../libs/dtos/audit/update-iso_standard.dto';
 import { InjectRepository } from '@nestjs/typeorm';
-import { IsoStandard, IsoStandardDocument } from './schemas/iso_standard.schema';
+import { IsoStandard, IsoStandardDocument } from '../../../../libs/Schemas/iso_standard.schema';
 import { Repository } from 'typeorm';
 import { InjectModel } from '@nestjs/mongoose';
 import { isValidObjectId, Model } from 'mongoose';

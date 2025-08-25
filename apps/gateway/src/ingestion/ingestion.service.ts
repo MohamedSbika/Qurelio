@@ -4,9 +4,9 @@ import { ClientProxy } from '@nestjs/microservices';
 import { firstValueFrom } from 'rxjs';
 import { ContainerClient } from '@azure/storage-blob';
 import { Express } from 'express';
-import { IngestDocumentDto } from 'apps/ingestion/src/dtos/ingest-document.dto';
-import { IngestFilesDto } from 'apps/ingestion/src/dtos/ingest-files.dto';
-import { UploadFilesDto } from 'apps/ingestion/src/dtos/upload-files.dto';
+import { IngestDocumentDto } from 'libs/dtos/ingestion/ingest-document.dto';
+import { IngestFilesDto } from 'libs/dtos/ingestion/ingest-files.dto';
+import { UploadFilesDto } from 'libs/dtos/ingestion/upload-files.dto';
 
 @Injectable()
 export class IngestionService {

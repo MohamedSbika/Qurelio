@@ -2,8 +2,8 @@
 import { Controller } from '@nestjs/common';
 import { MessagePattern, Payload } from '@nestjs/microservices';
 import { ArticleService } from './article.service';
-import { CreateArticleDto } from './dto/create-article.dto';
-import { UpdateArticleDto } from './dto/update-article.dto';
+import { CreateArticleDto } from '../../../../libs/dtos/audit/create-article.dto';
+import { UpdateArticleDto } from '../../../../libs/dtos/audit/update-article.dto';
 
 @Controller()
 export class ArticleController {
