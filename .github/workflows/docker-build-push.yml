@@ -30,14 +30,14 @@ jobs:
 
       # 4️⃣ Build and push Docker images for all services
       - name: Build and push Docker images
-        run: |
-          services=("audit" "frontend" "ingestion" "chatbot" "documents" "report" "event" "auth" "gateway")
-          for svc in "${services[@]}"; do
-            echo "Building and pushing $svc..."
-            if [ "$svc" == "frontend" ]; then
-              docker build -t hadilbenmessaouda/qms_dashboard:$svc ./frontend
-            else
-              docker build -t hadilbenmessaouda/qms_dashboard:$svc ./apps/$svc
-            fi
-            docker push hadilbenmessaouda/qms_dashboard:$svc
-          done
+  run: |
+    services=("audit" "frontend" "ingestion" "chatbot" "documents" "report" "event" "auth" "gateway")
+    for svc in "${services[@]}"; do
+      echo "Building and pushing $svc..."
+      if [ "$svc" == "frontend" ]; then
+        docker build -t hadilbenmessaouda/qms_dashboard:$svc -f ./frontend/dockerfile .
+      else
+        docker build -t hadilbenmessaouda/qms_dashboard:$svc -f ./apps/$svc/Dockerfile .
+      fi
+      docker push hadilbenmessaouda/qms_dashboard:$svc
+    done
