@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: documents
+  labels:
+    app: documents
+spec:
+  type: {{ .Values.service.type }}
+  selector:
+    app: documents
+  ports:
+    - protocol: TCP
+      port: {{ .Values.service.port }}
+      targetPort: {{ .Values.service.port }}

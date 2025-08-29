@@ -1,0 +1,40 @@
+# -- The number of pods to run.
+replicaCount: 1
+
+image:
+  # -- The Docker repository that holds all your service images.
+  repository: hadilbenmessaouda/qms_dashboard
+  
+  # -- The tag for this specific service and version.
+  # IMPORTANT: Your CI/CD pipeline MUST update this value to trigger a new deployment.
+  # Example starting value: "audit-1.0.0"
+  tag: "event-initial"
+  
+  # -- The image pull policy.
+  pullPolicy: IfNotPresent
+
+# -- A list of secrets to use for pulling the image from a private registry (if needed).
+# To use, you must first create a secret like: kubectl create secret docker-registry regcred ...
+# Then uncomment the following lines:
+# imagePullSecrets:
+#   - name: regcred
+
+# -- Configuration for the Service resource.
+service:
+  # -- The type of Kubernetes service.
+  type: ClusterIP
+  # -- The port the service exposes on the cluster.
+  port: 3006
+  # -- The port the container is listening on. Defaults to `service.port`.
+  targetPort: 3006
+
+# -- Resource requests and limits for the container.
+# It is highly recommended to set these values.
+resources:
+  requests:
+    memory: "256Mi"
+    cpu: "250m" # "0.25" is also valid, but "m" for millicores is standard
+  limits:
+    memory: "512Mi"
+    cpu: "500m" # "0.5" is also valid
+
