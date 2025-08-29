@@ -46,11 +46,6 @@ const allNavItems: NavItem[] = [
     path: '/profile',
   },
   {
-    name: 'Compliance',
-    icon: <ListIcon />,
-    subItems: [{ name: 'Compliance Dashboard', path: '/pages/ComplianceDashboard', pro: false }],
-  },
-  {
     name: 'Standards',
     icon: <ListIcon />,
     subItems: [

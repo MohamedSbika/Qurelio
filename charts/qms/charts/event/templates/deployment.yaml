@@ -1,48 +1,38 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: event
+  name: {{ include "event.fullname" . }}
   labels:
-    app: event
+    {{- include "event.labels" . | nindent 4 }}
 spec:
-  replicas: 1
+  replicas: {{ .Values.replicaCount }}
   selector:
     matchLabels:
-      app: event
+      app.kubernetes.io/name: {{ include "event.name" . }}
+      app.kubernetes.io/instance: {{ .Release.Name }}
   template:
     metadata:
       labels:
-        app: event
+        app.kubernetes.io/name: {{ include "event.name" . }}
+        app.kubernetes.io/instance: {{ .Release.Name }}
     spec:
+      {{- with .Values.imagePullSecrets }}
+      imagePullSecrets:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
       containers:
-      - name: event
-        image: hadilbenmessaouda/qms_dashboard:event
-        ports:
-        - containerPort: 3006
-        readinessProbe:
-          httpGet:
-            path: /health
-            port: 3006
-          initialDelaySeconds: 10
-          periodSeconds: 5
-        resources:
-          requests:
-            memory: "256Mi"
-            cpu: "0.25"
-          limits:
-            memory: "512Mi"
-            cpu: "0.5"
-
----
-apiVersion: v1
-kind: Service
-metadata:
-  name: event
-spec:
-  type: NodePort
-  selector:
-    app: event
-  ports:
-    - port: 3006
-      targetPort: 3006
-      nodePort: 30006
+        - name: {{ .Chart.Name }}
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          ports:
+            - name: http
+              containerPort: {{ .Values.service.targetPort }}
+              protocol: TCP
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: http
+            initialDelaySeconds: 10
+            periodSeconds: 5
+          resources:
+            {{- .Values.resources | toYaml | nindent 12 }}

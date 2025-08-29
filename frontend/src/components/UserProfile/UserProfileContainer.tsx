@@ -59,7 +59,7 @@ export default function UserProfileContainer({ user }: { user?: UserType }) {
     switch (role?.toLowerCase()) {
       case 'admin':
         return Crown;
-      case 'moderator':
+      case 'quality manager':
         return Shield;
       default:
         return UserCheck;
@@ -69,21 +69,21 @@ export default function UserProfileContainer({ user }: { user?: UserType }) {
   const fields = [
     {
       id: 'email',
-      label: 'Adresse Email',
+      label: 'Email Address',
       value: user.email,
       icon: Mail,
       type: 'email',
     },
     {
       id: 'firstName',
-      label: 'Prénom',
+      label: 'First Name',
       value: user.firstName,
       icon: User,
       type: 'text',
     },
     {
       id: 'lastName',
-      label: 'Nom',
+      label: 'Last Name',
       value: user.lastName,
       icon: User,
       type: 'text',

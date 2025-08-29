@@ -1,11 +1,19 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: auth
+  name: {{ include "auth.fullname" . }}
+  labels:
+    {{- include "auth.labels" . | nindent 4 }}
 spec:
   type: {{ .Values.service.type }}
-  selector:
-    app: auth
   ports:
     - port: {{ .Values.service.port }}
-      targetPort: 3002
+      targetPort: http
+      protocol: TCP
+      name: http
+      {{- if and (eq .Values.service.type "NodePort") .Values.service.nodePort }}
+      nodePort: {{ .Values.service.nodePort }}
+      {{- end }}
+  selector:
+    app.kubernetes.io/name: {{ include "auth.name" . }}
+    app.kubernetes.io/instance: {{ .Release.Name }}

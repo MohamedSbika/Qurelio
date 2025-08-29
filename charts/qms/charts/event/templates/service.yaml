@@ -1,14 +1,19 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: event
+  name: {{ include "event.fullname" . }}
   labels:
-    app: event
+    {{- include "event.labels" . | nindent 4 }}
 spec:
   type: {{ .Values.service.type }}
-  selector:
-    app: event
   ports:
-    - protocol: TCP
-      port: {{ .Values.service.port }}
-      targetPort: {{ .Values.service.port }}
+    - port: {{ .Values.service.port }}
+      targetPort: http
+      protocol: TCP
+      name: http
+      {{- if and (eq .Values.service.type "NodePort") .Values.service.nodePort }}
+      nodePort: {{ .Values.service.nodePort }}
+      {{- end }}
+  selector:
+    app.kubernetes.io/name: {{ include "event.name" . }}
+    app.kubernetes.io/instance: {{ .Release.Name }}

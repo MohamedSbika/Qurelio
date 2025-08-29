@@ -21,7 +21,7 @@ import ArticlesManagement from './pages/admin/ArticlesManagement';
 import QuestionsManagement from './pages/admin/QuestionsManagement';
 import HomePage from './pages/Dashboard/Home';
 import FileManagement from './components/Documents/FileManagement';
-
+import PrivateRoute from './components/auth/PrivateRoute';   // ✅ import here
 
 export default function App() {
   return (
@@ -29,65 +29,121 @@ export default function App() {
       <Router>
         <ScrollToTop />
         <Routes>
+          {/* Public routes */}
           <Route index path="/" element={<LandingPage />} />
           <Route path="/signin" element={<SignIn />} />
           <Route path="/signup" element={<SignUpForm />} />
-
           <Route path="/verify-email" element={<VerifyEmail />} />
           <Route path="/forgot-password" element={<ForgotPassword />} />
           <Route path="/reset-password" element={<ResetPassword />} />
 
+          {/* Protected routes */}
           <Route element={<AppLayout />}>
-            <Route index path="/dashboard" element={<Home />} />
-            <Route index path="/home" element={<HomePage />} />
-
-            {/* Other pages */}
-            <Route path="/standards/:id" element={<StandardsPage />} />
-            <Route path="/compliance" element={<ComplianceDashboard />} />
             <Route
-              path="/report/:standardId"
-              element={<NonConformityReport />}
+              path="/dashboard"
+              element={
+                <PrivateRoute>
+                  <Home />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/home"
+              element={
+                <PrivateRoute>
+                  <HomePage />
+                </PrivateRoute>
+              }
             />
 
-            <Route path="/profile" element={<UserProfiles />} />
-            <Route path="/calendar" element={<Calendar />} />
-            <Route path="/admin/users" element={<UserManagement />} />
-            <Route path="/admin/standards" element={<StandardsManagement />} />
-            <Route path="/admin/chapters" element={<ChaptersManagement />} />
-            <Route path="/admin/articles" element={<ArticlesManagement />} />
-            <Route path="/admin/questions" element={<QuestionsManagement />} />
-            <Route path="/files" element={<FileManagement />} />
-
-
-            {/* <Route path="/reports" element={<ReportsPage />} />
-
-           <Route path="/documentation" element={<DocumentsPage />} /> */}
-            {/* Keep DocumentList if it's a separate view */}
-            {/* <Route path="/documentation/list" element={<DocumentList />} /> */}
-
-            {/* Forms */}
-            {/* <Route path="/form-elements" element={<FormElements />} /> */}
-
-            {/* Tables */}
-            {/* <Route path="/basic-tables" element={<BasicTables />} /> */}
-
-            {/* Ui Elements */}
-            {/* <Route path="/alerts" element={<Alerts />} />
-            <Route path="/avatars" element={<Avatars />} />
-            <Route path="/badge" element={<Badges />} />
-            <Route path="/buttons" element={<Buttons />} />
-            <Route path="/images" element={<Images />} />
-            <Route path="/videos" element={<Videos />} /> */}
-
-            {/* Charts */}
-            {/* <Route path="/line-chart" element={<LineChart />} />
-            <Route path="/bar-chart" element={<BarChart />} />
-          </Route> */}
-
-            {/* Auth Layout */}
-
-            {/* Fallback Route */}
-            {/* <Route path="*" element={<NotFound />} /> */}
+            <Route
+              path="/standards/:id"
+              element={
+                <PrivateRoute>
+                  <StandardsPage />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/compliance"
+              element={
+                <PrivateRoute>
+                  <ComplianceDashboard />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/report/:standardId"
+              element={
+                <PrivateRoute>
+                  <NonConformityReport />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/profile"
+              element={
+                <PrivateRoute>
+                  <UserProfiles />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/calendar"
+              element={
+                <PrivateRoute>
+                  <Calendar />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/admin/users"
+              element={
+                <PrivateRoute>
+                  <UserManagement />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/admin/standards"
+              element={
+                <PrivateRoute>
+                  <StandardsManagement />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/admin/chapters"
+              element={
+                <PrivateRoute>
+                  <ChaptersManagement />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/admin/articles"
+              element={
+                <PrivateRoute>
+                  <ArticlesManagement />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/admin/questions"
+              element={
+                <PrivateRoute>
+                  <QuestionsManagement />
+                </PrivateRoute>
+              }
+            />
+            <Route
+              path="/files"
+              element={
+                <PrivateRoute>
+                  <FileManagement />
+                </PrivateRoute>
+              }
+            />
           </Route>
         </Routes>
       </Router>

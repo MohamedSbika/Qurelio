@@ -2,91 +2,6 @@
 /******/ 	"use strict";
 /******/ 	var __webpack_modules__ = ({
 
-/***/ "./apps/ingestion/src/dtos/ingest-document.dto.ts":
-/*!********************************************************!*\
-  !*** ./apps/ingestion/src/dtos/ingest-document.dto.ts ***!
-  \********************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-var _a;
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.IngestDocumentDto = void 0;
-const class_validator_1 = __webpack_require__(/*! class-validator */ "class-validator");
-class IngestDocumentDto {
-    content;
-    metadata;
-}
-exports.IngestDocumentDto = IngestDocumentDto;
-__decorate([
-    (0, class_validator_1.IsString)(),
-    (0, class_validator_1.IsNotEmpty)(),
-    __metadata("design:type", String)
-], IngestDocumentDto.prototype, "content", void 0);
-__decorate([
-    (0, class_validator_1.IsObject)(),
-    (0, class_validator_1.IsOptional)(),
-    __metadata("design:type", typeof (_a = typeof Record !== "undefined" && Record) === "function" ? _a : Object)
-], IngestDocumentDto.prototype, "metadata", void 0);
-
-
-/***/ }),
-
-/***/ "./apps/ingestion/src/dtos/ingest-files.dto.ts":
-/*!*****************************************************!*\
-  !*** ./apps/ingestion/src/dtos/ingest-files.dto.ts ***!
-  \*****************************************************/
-/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
-
-
-var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
-    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
-    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
-    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
-    return c > 3 && r && Object.defineProperty(target, key, r), r;
-};
-var __metadata = (this && this.__metadata) || function (k, v) {
-    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
-};
-var _a;
-Object.defineProperty(exports, "__esModule", ({ value: true }));
-exports.IngestFilesDto = void 0;
-const class_validator_1 = __webpack_require__(/*! class-validator */ "class-validator");
-class IngestFilesDto {
-    containerName;
-    blobNames;
-    metadata;
-}
-exports.IngestFilesDto = IngestFilesDto;
-__decorate([
-    (0, class_validator_1.IsString)(),
-    (0, class_validator_1.IsNotEmpty)(),
-    __metadata("design:type", String)
-], IngestFilesDto.prototype, "containerName", void 0);
-__decorate([
-    (0, class_validator_1.IsArray)(),
-    (0, class_validator_1.IsString)({ each: true }),
-    (0, class_validator_1.IsNotEmpty)({ each: true }),
-    __metadata("design:type", Array)
-], IngestFilesDto.prototype, "blobNames", void 0);
-__decorate([
-    (0, class_validator_1.IsObject)(),
-    (0, class_validator_1.IsOptional)(),
-    __metadata("design:type", typeof (_a = typeof Record !== "undefined" && Record) === "function" ? _a : Object)
-], IngestFilesDto.prototype, "metadata", void 0);
-
-
-/***/ }),
-
 /***/ "./apps/ingestion/src/ingestion.controller.ts":
 /*!****************************************************!*\
   !*** ./apps/ingestion/src/ingestion.controller.ts ***!
@@ -113,8 +28,8 @@ exports.IngestionController = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const microservices_1 = __webpack_require__(/*! @nestjs/microservices */ "@nestjs/microservices");
 const ingestion_service_1 = __webpack_require__(/*! ./ingestion.service */ "./apps/ingestion/src/ingestion.service.ts");
-const ingest_files_dto_1 = __webpack_require__(/*! ./dtos/ingest-files.dto */ "./apps/ingestion/src/dtos/ingest-files.dto.ts");
-const ingest_document_dto_1 = __webpack_require__(/*! ./dtos/ingest-document.dto */ "./apps/ingestion/src/dtos/ingest-document.dto.ts");
+const ingest_files_dto_1 = __webpack_require__(/*! ../../../libs/dtos/ingestion/ingest-files.dto */ "./libs/dtos/ingestion/ingest-files.dto.ts");
+const ingest_document_dto_1 = __webpack_require__(/*! ../../../libs/dtos/ingestion/ingest-document.dto */ "./libs/dtos/ingestion/ingest-document.dto.ts");
 let IngestionController = IngestionController_1 = class IngestionController {
     ingestionService;
     logger = new common_1.Logger(IngestionController_1.name);
@@ -622,6 +537,91 @@ exports.IngestionService = IngestionService = IngestionService_1 = __decorate([
 
 /***/ }),
 
+/***/ "./libs/dtos/ingestion/ingest-document.dto.ts":
+/*!****************************************************!*\
+  !*** ./libs/dtos/ingestion/ingest-document.dto.ts ***!
+  \****************************************************/
+/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+
+
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+var _a;
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.IngestDocumentDto = void 0;
+const class_validator_1 = __webpack_require__(/*! class-validator */ "class-validator");
+class IngestDocumentDto {
+    content;
+    metadata;
+}
+exports.IngestDocumentDto = IngestDocumentDto;
+__decorate([
+    (0, class_validator_1.IsString)(),
+    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", String)
+], IngestDocumentDto.prototype, "content", void 0);
+__decorate([
+    (0, class_validator_1.IsObject)(),
+    (0, class_validator_1.IsOptional)(),
+    __metadata("design:type", typeof (_a = typeof Record !== "undefined" && Record) === "function" ? _a : Object)
+], IngestDocumentDto.prototype, "metadata", void 0);
+
+
+/***/ }),
+
+/***/ "./libs/dtos/ingestion/ingest-files.dto.ts":
+/*!*************************************************!*\
+  !*** ./libs/dtos/ingestion/ingest-files.dto.ts ***!
+  \*************************************************/
+/***/ (function(__unused_webpack_module, exports, __webpack_require__) {
+
+
+var __decorate = (this && this.__decorate) || function (decorators, target, key, desc) {
+    var c = arguments.length, r = c < 3 ? target : desc === null ? desc = Object.getOwnPropertyDescriptor(target, key) : desc, d;
+    if (typeof Reflect === "object" && typeof Reflect.decorate === "function") r = Reflect.decorate(decorators, target, key, desc);
+    else for (var i = decorators.length - 1; i >= 0; i--) if (d = decorators[i]) r = (c < 3 ? d(r) : c > 3 ? d(target, key, r) : d(target, key)) || r;
+    return c > 3 && r && Object.defineProperty(target, key, r), r;
+};
+var __metadata = (this && this.__metadata) || function (k, v) {
+    if (typeof Reflect === "object" && typeof Reflect.metadata === "function") return Reflect.metadata(k, v);
+};
+var _a;
+Object.defineProperty(exports, "__esModule", ({ value: true }));
+exports.IngestFilesDto = void 0;
+const class_validator_1 = __webpack_require__(/*! class-validator */ "class-validator");
+class IngestFilesDto {
+    containerName;
+    blobNames;
+    metadata;
+}
+exports.IngestFilesDto = IngestFilesDto;
+__decorate([
+    (0, class_validator_1.IsString)(),
+    (0, class_validator_1.IsNotEmpty)(),
+    __metadata("design:type", String)
+], IngestFilesDto.prototype, "containerName", void 0);
+__decorate([
+    (0, class_validator_1.IsArray)(),
+    (0, class_validator_1.IsString)({ each: true }),
+    (0, class_validator_1.IsNotEmpty)({ each: true }),
+    __metadata("design:type", Array)
+], IngestFilesDto.prototype, "blobNames", void 0);
+__decorate([
+    (0, class_validator_1.IsObject)(),
+    (0, class_validator_1.IsOptional)(),
+    __metadata("design:type", typeof (_a = typeof Record !== "undefined" && Record) === "function" ? _a : Object)
+], IngestFilesDto.prototype, "metadata", void 0);
+
+
+/***/ }),
+
 /***/ "@azure/storage-blob":
 /*!**************************************!*\
   !*** external "@azure/storage-blob" ***!
@@ -835,7 +835,8 @@ const dotenv = __webpack_require__(/*! dotenv */ "dotenv");
 const ingestion_module_1 = __webpack_require__(/*! ./ingestion.module */ "./apps/ingestion/src/ingestion.module.ts");
 dotenv.config();
 async function bootstrap() {
-    const app = await core_1.NestFactory.createMicroservice(ingestion_module_1.IngestionModule, {
+    const app = await core_1.NestFactory.create(ingestion_module_1.IngestionModule);
+    app.connectMicroservice({
         transport: microservices_1.Transport.RMQ,
         options: {
             urls: [process.env.RABBITMQ_URL || 'amqp://hadil:hadil123@localhost:5672'],
@@ -857,7 +858,9 @@ async function bootstrap() {
         forbidNonWhitelisted: true,
     }));
     console.log(process.env.MONGO_URI);
-    await app.listen();
+    await app.startAllMicroservices();
+    const port = 3007;
+    await app.listen(port);
     console.log('Ingestion microservice is listening on RabbitMQ');
     const logger = new common_1.Logger('Bootstrap');
     logger.log('Connecting to RabbitMQ...');

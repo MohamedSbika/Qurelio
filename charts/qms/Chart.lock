@@ -1,9 +1,9 @@
 dependencies:
-- name: auth
-  repository: file://./charts/auth
-  version: 0.1.0
 - name: audit
   repository: file://./charts/audit
+  version: 0.1.0
+- name: auth
+  repository: file://./charts/auth
   version: 0.1.0
 - name: chatbot
   repository: file://./charts/chatbot
@@ -14,17 +14,17 @@ dependencies:
 - name: event
   repository: file://./charts/event
   version: 0.1.0
+- name: frontend
+  repository: file://./charts/frontend
+  version: 0.1.0
+- name: gateway
+  repository: file://./charts/gateway
+  version: 0.1.0
 - name: ingestion
   repository: file://./charts/ingestion
   version: 0.1.0
 - name: report
   repository: file://./charts/report
   version: 0.1.0
-- name: gateway
-  repository: file://./charts/gateway
-  version: 0.1.0
-- name: frontend
-  repository: file://./charts/frontend
-  version: 0.1.0
-digest: sha256:ef91970a380d0c11d298bc6fef8c193eec59e6a21234869b6c5790926dd4b1a0
-generated: "2025-08-29T00:58:14.446525+01:00"
+digest: sha256:cc8f2837b2f9092234fd4c74569fa59f3194d5470c411a31dd1e69cdfe1512f4
+generated: "2025-08-29T20:28:20.6741912+01:00"

@@ -1,31 +1,37 @@
-apiVersion: v2
-name: qms
-version: 0.1.0
-dependencies:
-  - name: auth
+    apiVersion: v2
+    name: qms
+    description: A Helm umbrella chart for the complete QMS application
+    type: application
     version: 0.1.0
-    repository: "file://./charts/auth"
-  - name: audit
-    version: 0.1.0
-    repository: "file://./charts/audit"
-  - name: chatbot
-    version: 0.1.0
-    repository: "file://./charts/chatbot"
-  - name: documents
-    version: 0.1.0
-    repository: "file://./charts/documents"
-  - name: event
-    version: 0.1.0
-    repository: "file://./charts/event"
-  - name: ingestion
-    version: 0.1.0
-    repository: "file://./charts/ingestion"
-  - name: report
-    version: 0.1.0
-    repository: "file://./charts/report"
-  - name: gateway
-    version: 0.1.0
-    repository: "file://./charts/gateway"
-  - name: frontend
-    version: 0.1.0
-    repository: "file://./charts/frontend"
+    appVersion: "1.0.0"
+
+    # -- This is the crucial section --
+    dependencies:
+    - name: audit
+      version: "0.1.0" # This must match the version in the sub-chart's Chart.yaml
+      repository: "file://./charts/audit"
+    - name: auth
+      version: "0.1.0"
+      repository: "file://./charts/auth"
+    - name: chatbot
+      version: "0.1.0"
+      repository: "file://./charts/chatbot"
+    - name: documents
+      version: "0.1.0"
+      repository: "file://./charts/documents"
+    - name: event
+      version: "0.1.0"
+      repository: "file://./charts/event"
+    - name: frontend
+      version: "0.1.0"
+      repository: "file://./charts/frontend"
+    - name: gateway
+      version: "0.1.0"
+      repository: "file://./charts/gateway"
+    - name: ingestion
+      version: "0.1.0"
+      repository: "file://./charts/ingestion"
+    - name: report
+      version: "0.1.0"
+      repository: "file://./charts/report"
+    
