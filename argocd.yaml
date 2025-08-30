@@ -1,0 +1,49 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  # This is the name that will appear on the application card in the Argo CD UI.
+  name: qms-production
+  
+  # This manifest MUST be created in the 'argocd' namespace.
+  namespace: argocd
+spec:
+  # The project this application belongs to. 'default' is fine for most uses.
+  project: default
+
+  # The 'source' section defines where the desired state (your code) is located.
+  source:
+    # --- IMPORTANT ---
+    # Change this URL to the actual URL of YOUR Git repository.
+    repoURL: 'https://github.com/HadilBenMessaouda/QMS.git'
+    
+    # The branch that Argo CD should track. HEAD means the latest commit of the default branch.
+    targetRevision: HEAD
+    
+    # The path within your repository where the Helm chart is located.
+    path: 'charts/qms'
+    
+    # This empty block tells Argo CD to treat the source path as a Helm chart.
+    helm: {}
+
+  # The 'destination' section defines where to deploy the application.
+  destination:
+    # This URL means "the same Kubernetes cluster where Argo CD is running".
+    server: 'https://kubernetes.default.svc'
+    
+    # The namespace in your cluster where all your QMS services will be deployed.
+    namespace: 'qms-production'
+
+  # The 'syncPolicy' defines how Argo CD keeps your application synchronized with the Git repository.
+  syncPolicy:
+    # This enables automatic synchronization. When you push to Git, Argo CD will deploy automatically.
+    automated:
+      # If you delete a file from your Helm chart in Git, Argo CD will delete the corresponding resource from the cluster.
+      prune: true
+      
+      # If someone makes a manual change in the cluster (e.g., `kubectl edit deployment`), Argo CD will automatically revert it to match the state defined in Git.
+      selfHeal: true
+      
+    syncOptions:
+      # This is a very useful option that will automatically create the 'qms-production' namespace if it doesn't already exist.
+      - CreateNamespace=true
+
