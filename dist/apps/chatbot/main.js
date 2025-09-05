@@ -21,30 +21,37 @@ var __metadata = (this && this.__metadata) || function (k, v) {
 var __param = (this && this.__param) || function (paramIndex, decorator) {
     return function (target, key) { decorator(target, key, paramIndex); }
 };
+var ChatbotController_1;
 var _a, _b, _c;
 Object.defineProperty(exports, "__esModule", ({ value: true }));
 exports.ChatbotController = void 0;
 const common_1 = __webpack_require__(/*! @nestjs/common */ "@nestjs/common");
 const microservices_1 = __webpack_require__(/*! @nestjs/microservices */ "@nestjs/microservices");
 const chatbot_service_1 = __webpack_require__(/*! ./chatbot.service */ "./apps/chatbot/src/chatbot.service.ts");
-let ChatbotController = class ChatbotController {
+let ChatbotController = ChatbotController_1 = class ChatbotController {
     chatbotService;
+    logger = new common_1.Logger(ChatbotController_1.name);
     constructor(chatbotService) {
         this.chatbotService = chatbotService;
     }
     async handleAskChatbot(data, context) {
         const channel = context.getChannelRef();
         const originalMsg = context.getMessage();
-        console.log('Chatbot Microservice: Received question via RMQ:', data.question, 'Language:', data.language);
+        if (!data.sessionId) {
+            this.logger.error('Received request without a sessionId. Aborting.');
+            channel.ack(originalMsg);
+            return { answer: "Error: A session ID is required to maintain conversation context." };
+        }
+        this.logger.log(`Received question for session [${data.sessionId}]: "${data.question}"`);
         let answer;
         try {
-            answer = await this.chatbotService.getChatResponse(data.question, data.language);
+            answer = await this.chatbotService.getChatResponse(data.question, data.sessionId);
             channel.ack(originalMsg);
         }
         catch (error) {
-            console.error('Chatbot Microservice: Error processing chat request:', error);
+            this.logger.error(`Error processing chat request for session [${data.sessionId}]:`, error);
             channel.ack(originalMsg);
-            answer = "Désolé, une erreur est survenue lors du traitement de votre demande.";
+            answer = "Sorry, an error occurred while processing your request.";
         }
         return { answer };
     }
@@ -58,7 +65,7 @@ __decorate([
     __metadata("design:paramtypes", [Object, typeof (_b = typeof microservices_1.RmqContext !== "undefined" && microservices_1.RmqContext) === "function" ? _b : Object]),
     __metadata("design:returntype", typeof (_c = typeof Promise !== "undefined" && Promise) === "function" ? _c : Object)
 ], ChatbotController.prototype, "handleAskChatbot", null);
-exports.ChatbotController = ChatbotController = __decorate([
+exports.ChatbotController = ChatbotController = ChatbotController_1 = __decorate([
     (0, common_1.Controller)(),
     __metadata("design:paramtypes", [typeof (_a = typeof chatbot_service_1.ChatbotService !== "undefined" && chatbot_service_1.ChatbotService) === "function" ? _a : Object])
 ], ChatbotController);
@@ -147,12 +154,15 @@ const runnables_1 = __webpack_require__(/*! @langchain/core/runnables */ "@langc
 const output_parsers_1 = __webpack_require__(/*! @langchain/core/output_parsers */ "@langchain/core/output_parsers");
 const prompts_1 = __webpack_require__(/*! @langchain/core/prompts */ "@langchain/core/prompts");
 const chromadb_1 = __webpack_require__(/*! chromadb */ "chromadb");
+const document_1 = __webpack_require__(/*! langchain/util/document */ "langchain/util/document");
+const messages_1 = __webpack_require__(/*! @langchain/core/messages */ "@langchain/core/messages");
+const chat_history_1 = __webpack_require__(/*! @langchain/core/chat_history */ "@langchain/core/chat_history");
 let ChatbotService = ChatbotService_1 = class ChatbotService {
     logger = new common_1.Logger(ChatbotService_1.name);
     llm;
     embeddings;
     vectorStore;
-    retriever;
+    messageHistories = {};
     async onModuleInit() {
         this.logger.log('Initializing ChatbotService...');
         const API_KEY = process.env.GOOGLE_API_KEY;
@@ -170,31 +180,48 @@ let ChatbotService = ChatbotService_1 = class ChatbotService {
             apiKey: API_KEY,
         });
         this.vectorStore = new chroma_1.Chroma(this.embeddings, {
-            url: 'http://localhost:8000',
+            url: process.env.CHROMA_DB_PATH || 'http://localhost:8000',
             collectionName: 'my_rag_free_collection',
-        });
-        this.retriever = this.vectorStore.asRetriever({
-            k: 3,
         });
         await this.addExampleDocumentsIfNotExists();
         this.logger.log('ChatbotService initialized.');
     }
     async addExampleDocumentsIfNotExists() {
         try {
-            const tempChromaClient = new chromadb_1.ChromaClient({ path: 'http://localhost:8000' });
-            const collection = await tempChromaClient.getOrCreateCollection({ name: 'my_rag_free_collection' });
+            const tempChromaClient = new chromadb_1.ChromaClient({
+                path: 'http://localhost:8000',
+            });
+            const collection = await tempChromaClient.getOrCreateCollection({
+                name: 'my_rag_free_collection',
+            });
             const count = await collection.count();
             if (count === 0) {
                 this.logger.log('Adding example documents to ChromaDB for the first time...');
                 const docs = [
-                    new documents_1.Document({ pageContent: "NestJS est un framework progressif Node.js pour la construction d'applications côté serveur efficaces, fiables et évolutives." }),
-                    new documents_1.Document({ pageContent: "RabbitMQ est un broker de messages open source qui met en œuvre le Advanced Message Queuing Protocol (AMQP) pour une communication asynchrone." }),
-                    new documents_1.Document({ pageContent: "Un API Gateway est un point d'entrée unique qui gère l'authentification, le routage des requêtes et la composition de la réponse pour les microservices." }),
-                    new documents_1.Document({ pageContent: "Le RAG (Retrieval-Augmented Generation) est une technique qui permet aux modèles de langage de consulter une base de connaissances externe pour générer des réponses plus précises et contextuelles." }),
-                    new documents_1.Document({ pageContent: "Gemini 1.5 Flash est un modèle de langage multimodale très performant et rapide de Google AI, idéal pour les applications à faible latence." }),
-                    new documents_1.Document({ pageContent: "Google AI Studio permet d'accéder aux modèles Gemini et de générer des clés API pour les développeurs." }),
-                    new documents_1.Document({ pageContent: "ChromaDB est une base de données vectorielle open-source, facile à utiliser et idéale pour le développement local et les applications gratuites." }),
-                    new documents_1.Document({ pageContent: "Les microservices sont une approche architecturale qui décompose une application en un ensemble de services plus petits, indépendants et faiblement couplés." }),
+                    new documents_1.Document({
+                        pageContent: "NestJS est un framework progressif Node.js pour la construction d'applications côté serveur efficaces, fiables et évolutives.",
+                    }),
+                    new documents_1.Document({
+                        pageContent: 'RabbitMQ est un broker de messages open source qui met en œuvre le Advanced Message Queuing Protocol (AMQP) pour une communication asynchrone.',
+                    }),
+                    new documents_1.Document({
+                        pageContent: "Un API Gateway est un point d'entrée unique qui gère l'authentification, le routage des requêtes et la composition de la réponse pour les microservices.",
+                    }),
+                    new documents_1.Document({
+                        pageContent: 'Le RAG (Retrieval-Augmented Generation) est une technique qui permet aux modèles de langage de consulter une base de connaissances externe pour générer des réponses plus précises et contextuelles.',
+                    }),
+                    new documents_1.Document({
+                        pageContent: 'Gemini 1.5 Flash est un modèle de langage multimodale très performant et rapide de Google AI, idéal pour les applications à faible latence.',
+                    }),
+                    new documents_1.Document({
+                        pageContent: "Google AI Studio permet d'accéder aux modèles Gemini et de générer des clés API pour les développeurs.",
+                    }),
+                    new documents_1.Document({
+                        pageContent: 'ChromaDB est une base de données vectorielle open-source, facile à utiliser et idéale pour le développement local et les applications gratuites.',
+                    }),
+                    new documents_1.Document({
+                        pageContent: 'Les microservices sont une approche architecturale qui décompose une application en un ensemble de services plus petits, indépendants et faiblement couplés.',
+                    }),
                 ];
                 await this.vectorStore.addDocuments(docs);
                 this.logger.log('Example documents added.');
@@ -207,66 +234,91 @@ let ChatbotService = ChatbotService_1 = class ChatbotService {
             this.logger.error('Could not connect to ChromaDB or add documents, make sure it is running. Error:', error.message);
         }
     }
-    async getChatResponse(question, language) {
-        this.logger.log('Processing question:', question);
+    async getChatResponse(question, sessionId) {
+        this.logger.log(`Processing question for session [${sessionId}]: "${question}"`);
         try {
-            const scoreThreshold = 0.5;
-            const resultsWithScores = await this.vectorStore.similaritySearchWithScore(question, 3);
-            this.logger.debug(`Retrieved ${resultsWithScores.length} results with scores.`);
-            const relevantDocuments = resultsWithScores.filter(([doc, score]) => score < scoreThreshold);
-            this.logger.log(`Found ${relevantDocuments.length} documents meeting the score threshold of < ${scoreThreshold}.`);
-            if (relevantDocuments.length === 0) {
-                this.logger.log('No relevant context found after filtering. Switching to general conversation mode.');
-                const generalPromptTemplate = prompts_1.PromptTemplate.fromTemplate(`
-            You are a helpful and friendly assistant. Answer the user's question.
-            IMPORTANT: Always answer in the same language as the question.
+            const history = this.getHistoryForSession(sessionId);
+            const questionGeneratorChain = runnables_1.RunnableSequence.from([
+                prompts_1.ChatPromptTemplate.fromMessages([
+                    new prompts_1.MessagesPlaceholder('chat_history'),
+                    ['human', '{question}'],
+                ]),
+                this.llm,
+                new output_parsers_1.StringOutputParser(),
+            ]);
+            const customRetriever = async (input) => {
+                const scoreThreshold = 0.5;
+                this.logger.log(`Performing similarity search with score (threshold: < ${scoreThreshold})`);
+                const resultsWithScores = await this.vectorStore.similaritySearchWithScore(input.question, 4);
+                this.logger.debug(`Retrieved ${resultsWithScores.length} raw results with scores.`);
+                const relevantDocuments = resultsWithScores
+                    .filter(([doc, score]) => score < scoreThreshold)
+                    .map(([doc, score]) => doc);
+                this.logger.log(`Found ${relevantDocuments.length} documents meeting the score threshold.`);
+                return (0, document_1.formatDocumentsAsString)(relevantDocuments);
+            };
+            const ragPrompt = prompts_1.ChatPromptTemplate.fromMessages([
+                [
+                    'system',
+                    `Using only the context provided below, answer the user's question. Be concise, direct, and helpful.
+If the answer is not in the context, state that you cannot find the information in the available documents.
+IMPORTANT: Always answer in the same language as the question.
 
-            Question: {question}
-            Answer:
-        `);
-                const generalChain = runnables_1.RunnableSequence.from([
-                    generalPromptTemplate,
-                    this.llm,
-                    new output_parsers_1.StringOutputParser(),
-                ]);
-                const result = await generalChain.invoke({ question });
-                this.logger.log('Generated general response.');
-                return result;
-            }
-            else {
-                this.logger.log('Relevant context found. Proceeding with RAG.');
-                const context = relevantDocuments.map(([doc, score]) => doc.pageContent).join("\n\n");
-                this.logger.debug('Retrieved context: ' + context.substring(0, 200) + '...');
-                const ragPromptTemplate = prompts_1.PromptTemplate.fromTemplate(`
-            Using only the context below, answer the question.
-            If the answer is not in the context, clearly state that you cannot find it with the available information.
-            Be concise, direct, and helpful.
-            IMPORTANT: Always answer in the same language as the question.
-
-            Context:
-            {context}
-
-            Question: {question}
-            Answer:
-        `);
-                const ragChain = runnables_1.RunnableSequence.from([
-                    {
-                        context: () => context,
-                        question: (input) => input.question,
-                    },
-                    ragPromptTemplate,
-                    this.llm,
-                    new output_parsers_1.StringOutputParser(),
-                ]);
-                const result = await ragChain.invoke({ question });
-                this.logger.log('Generated RAG response.');
-                return result;
-            }
+Context:
+{context}`,
+                ],
+                new prompts_1.MessagesPlaceholder('chat_history'),
+                ['human', '{question}'],
+            ]);
+            const generalPrompt = prompts_1.ChatPromptTemplate.fromMessages([
+                [
+                    'system',
+                    `You are a friendly and helpful assistant. Answer the user's question based on the conversation history.
+IMPORTANT: Always answer in the same language as the question.`,
+                ],
+                new prompts_1.MessagesPlaceholder('chat_history'),
+                ['human', '{question}'],
+            ]);
+            const fullChain = runnables_1.RunnableSequence.from([
+                runnables_1.RunnablePassthrough.assign({
+                    standalone_question: questionGeneratorChain,
+                }),
+                runnables_1.RunnablePassthrough.assign({
+                    context: (input) => customRetriever({ question: input.standalone_question }),
+                }),
+                new runnables_1.RunnableBranch({
+                    branches: [
+                        [
+                            new runnables_1.RunnableLambda({ func: (input) => input.context.trim() !== '' }),
+                            ragPrompt.pipe(this.llm),
+                        ],
+                    ],
+                    default: generalPrompt.pipe(this.llm),
+                }),
+                new output_parsers_1.StringOutputParser(),
+            ]);
+            const result = await fullChain.invoke({
+                question: question,
+                chat_history: await history.getMessages(),
+            });
+            await history.addMessages([
+                new messages_1.HumanMessage(question),
+                new messages_1.AIMessage(result),
+            ]);
+            this.logger.log(`Generated response for session [${sessionId}].`);
+            return result;
         }
         catch (error) {
-            this.logger.error('Error during LLM invocation or retrieval:', error.message, error.stack);
-            return "Sorry, the language model or database encountered an error. Please try again later.";
+            this.logger.error(`Error during chain invocation for session [${sessionId}]:`, error.message, error.stack);
+            return 'Sorry, the language model or database encountered an error. Please try again later.';
         }
+    }
+    getHistoryForSession(sessionId) {
+        if (!this.messageHistories[sessionId]) {
+            this.logger.log(`Creating new chat history for session: ${sessionId}`);
+            this.messageHistories[sessionId] = new chat_history_1.InMemoryChatMessageHistory();
+        }
+        return this.messageHistories[sessionId];
     }
 };
 exports.ChatbotService = ChatbotService;
@@ -287,6 +339,16 @@ module.exports = require("@langchain/community/vectorstores/chroma");
 
 /***/ }),
 
+/***/ "@langchain/core/chat_history":
+/*!***********************************************!*\
+  !*** external "@langchain/core/chat_history" ***!
+  \***********************************************/
+/***/ ((module) => {
+
+module.exports = require("@langchain/core/chat_history");
+
+/***/ }),
+
 /***/ "@langchain/core/documents":
 /*!********************************************!*\
   !*** external "@langchain/core/documents" ***!
@@ -294,6 +356,16 @@ module.exports = require("@langchain/community/vectorstores/chroma");
 /***/ ((module) => {
 
 module.exports = require("@langchain/core/documents");
+
+/***/ }),
+
+/***/ "@langchain/core/messages":
+/*!*******************************************!*\
+  !*** external "@langchain/core/messages" ***!
+  \*******************************************/
+/***/ ((module) => {
+
+module.exports = require("@langchain/core/messages");
 
 /***/ }),
 
@@ -384,6 +456,16 @@ module.exports = require("chromadb");
 /***/ ((module) => {
 
 module.exports = require("dotenv");
+
+/***/ }),
+
+/***/ "langchain/util/document":
+/*!******************************************!*\
+  !*** external "langchain/util/document" ***!
+  \******************************************/
+/***/ ((module) => {
+
+module.exports = require("langchain/util/document");
 
 /***/ })
 

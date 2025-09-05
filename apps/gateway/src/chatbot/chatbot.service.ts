@@ -1,4 +1,3 @@
-// apps/api-gateway/src/gateway.service.ts
 import { Injectable, Inject } from '@nestjs/common';
 import { ClientProxy } from '@nestjs/microservices';
 import { firstValueFrom } from 'rxjs';
@@ -11,11 +10,18 @@ export class ChatbotService {
 
   async getChatResponse(
     question: string,
+    sessionId: string,
     language?: string,
   ): Promise<{ answer: string }> {
-    // Send the question and language to the chatbot microservice
+    
+    const payload = {
+      question,
+      sessionId,
+      language,
+    };
+
     return firstValueFrom(
-      this.chatbotClient.send({ cmd: 'ask_chatbot' }, { question, language }),
+      this.chatbotClient.send({ cmd: 'ask_chatbot' }, payload),
     );
   }
 }
