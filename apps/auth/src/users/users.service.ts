@@ -1,4 +1,4 @@
-import { BadRequestException, Injectable, InternalServerErrorException, NotFoundException, OnModuleInit, UnauthorizedException } from '@nestjs/common';
+import { BadRequestException, Inject, Injectable, InternalServerErrorException, NotFoundException, OnModuleInit, UnauthorizedException } from '@nestjs/common';
 import { ObjectId } from 'mongodb';
 import { createUserDto } from '../../../../libs/dtos/auth/createuser.dto';
 import * as bcrypt from 'bcrypt';
@@ -11,6 +11,7 @@ import { nanoid } from 'nanoid';
 import { Users } from '../../../../libs/Schemas/user.schema';
 import { RefreshToken } from '../../../../libs/Schemas/refresh-token.schema';
 import { ResetToken } from '../../../../libs/Schemas/reset-token.schema';
+import { Notification } from '../../../../libs/Schemas/notification.schema';
 import { isValidObjectId, Model as MongooseModel, Types } from 'mongoose';
 import { InjectModel } from '@nestjs/mongoose';
 import { Role } from '../../../../libs/dtos/auth/enums/Role.enum';
@@ -22,6 +23,8 @@ export class UsersService implements OnModuleInit {
     @InjectModel('Users') private readonly userModel: MongooseModel<Users>,
     @InjectModel('RefreshToken') private readonly refreshTokenModel: MongooseModel<RefreshToken>,
     @InjectModel('ResetToken') private readonly resetTokenModel: MongooseModel<ResetToken>,
+    @InjectModel('Notification') private readonly notificationModel: MongooseModel<Notification>,
+    @Inject('NOTIF_CLIENT') private readonly notifClient: MongooseModel<Notification>,
     private configService: ConfigService,
     private readonly mailService: MailService,
   ) {}
@@ -61,6 +64,9 @@ export class UsersService implements OnModuleInit {
     console.log('Static admin account created successfully:', adminEmail);
   }
 
+
+    //////// ******************************************************** ////////////////
+
   async register(createUserDto: createUserDto, role: Role) {
     if (role === Role.Admin) {
       console.log('Admin registration is not allowed');
@@ -87,8 +93,17 @@ export class UsersService implements OnModuleInit {
     await this.mailService.sendOtpEmail(rest.email);
     console.log('OTP sent to email:', rest.email);
 
+      // Emit to  microservice notif 
+    this.notifClient.emit(
+      'user_registered', 
+      { userId: newUser._id.toString(), email: rest.email },
+    );
+
     return { message: 'User registered. Please verify your email with the OTP sent.' };
   }
+
+  ///////////////////// ********************************************/////////////////
+
 
   async verifyEmail(email: string, otp: string) {
     const isValid = await this.mailService.verifyOtp(email, otp);

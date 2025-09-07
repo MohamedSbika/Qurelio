@@ -11,6 +11,8 @@ import { ChatbotModule } from './chatbot/chatbot.module';
 import { EventModule } from './event/event.module';
 import { ReportModule } from './report/report.module';
 import { DocumentsModule } from './documents/documents.module';
+import { NotifsService } from './notifs/notifs.service';
+import { NotifsModule } from './notifs/notifs.module';
 
 @Module({
   imports: [
@@ -26,6 +28,7 @@ import { DocumentsModule } from './documents/documents.module';
     EventModule,
     ReportModule,
     DocumentsModule,
+    NotifsModule,
   ],
   controllers: [],
   providers: [],

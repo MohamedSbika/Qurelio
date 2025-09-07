@@ -155,6 +155,20 @@ services:
       - qms-network
     restart: unless-stopped
 
+  notifications:
+    container_name: qms-notifs
+    build:
+      context: .
+      dockerfile: apps/notifs/Dockerfile
+    ports:
+      - "3010:3010"
+    env_file: .env
+    depends_on:
+      - rabbitmq
+    networks:
+      - qms-network
+    restart: unless-stopped
+
   # --- Frontend Service ---
   frontend:
     container_name: qms-frontend
